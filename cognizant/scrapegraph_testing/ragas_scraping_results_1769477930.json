@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "model": "qwen3:0.6b",
+    "total_urls": 5,
+    "successful": 5,
+    "failed": 0,
+    "total_time": 64.70257306098938,
+    "scraped_at": "2026-01-27 07:08:50"
+  },
+  "results": [
+    {
+      "url": "https://langfuse.com/guides/cookbook/evaluation_of_rag_with_ragas",
+      "success": true,
+      "execution_time": 14.936899900436401,
+      "data": {
+        "instructions": [
+          "1. Create a dataset with relevant questions, contexts, and answers using Langchain. Ensure the dataset is properly formatted.",
+          "2. Use Langchain to evaluate the dataset with the specified metrics (e.g., accuracy, F1 score).",
+          "3. After evaluation, add the scores to Langfuse. This can be done by creating a trace and linking it to the scores.",
+          "4. Export the dataframe from Langfuse and add the trace ID for further analysis."
+        ],
+        "code_snippet": "from langchain.datasets import fiqa\n\n# Create the fiqa dataset\nfiqa_dataset = fiqa.load()\n\n# Evaluate the dataset\nresults = fiqa_dataset.evaluate(metrics=['accuracy'])\n\n# Add scores to Langfuse\nfor trace in results:\n    trace.add_scores(trace_id=trace.trace_id, scores=trace.scores)"
+      },
+      "scraped_at": "2026-01-27 07:08:00"
+    },
+    {
+      "url": "https://github.com/vibrantlabsai/ragas",
+      "success": true,
+      "execution_time": 13.121134996414185,
+      "data": {
+        "1. Main topic or title": "Supercharge Your LLM Application Evaluations 🚀",
+        "2. Key concepts or features mentioned": [
+          "Objective Metrics",
+          "Test Data Generation",
+          "Seamless Integrations",
+          "Build feedback loops",
+          "GitHub Integrations"
+        ],
+        "3. Important technical details": [
+          "GitHub Copilot",
+          "GitHub Spark",
+          "GitHub Models",
+          "Enterprise-grade security features",
+          "AI Code Creation"
+        ],
+        "4. Code examples or usage patterns (if any)": [
+          "DiscreteMetric"
+        ],
+        "5. Main purpose or use case": "Evaluate LLM applications with precision using both LLM-based and traditional metrics, automatically create test datasets, and integrate with popular frameworks and observability tools."
+      },
+      "scraped_at": "2026-01-27 07:08:13"
+    },
+    {
+      "url": "https://docs.ragas.io/en/latest/getstarted/evals/",
+      "success": true,
+      "execution_time": 13.502689838409424,
+      "data": {
+        "main-topic": "Ragas Office Hours",
+        "key-concepts": [
+          "Experimentation",
+          "Datasets",
+          "Metrics"
+        ],
+        "important-technical-details": [
+          "pre-built metrics",
+          "evaluation logic",
+          "LLM integrations",
+          "OpenAI, Google, Ollama providers"
+        ],
+        "code-examples": [
+          "Dataset",
+          "Evaluation functions"
+        ],
+        "main-purpose": "help set up Evals for AI applications"
+      },
+      "scraped_at": "2026-01-27 07:08:27"
+    },
+    {
+      "url": "https://docs.ragas.io/en/stable/getstarted/rag_eval/",
+      "success": true,
+      "execution_time": 15.850193977355957,
+      "data": {
+        "1. Main topic or title": "Ragas Office Hours",
+        "2. Key concepts or features mentioned": [
+          "core concepts",
+          "metrics",
+          "agents or tool use cases",
+          "test data generation",
+          "components",
+          "how-to guides",
+          "customizations",
+          "optimizers",
+          "applications",
+          "CLI",
+          "integrations",
+          "references",
+          "table of contents",
+          "build a simple RAG system"
+        ],
+        "3. Important technical details": [
+          "embedding models",
+          "OpenAI",
+          "RAG system components",
+          "metrics",
+          "context recall",
+          "faithfulness",
+          "factual correctness"
+        ],
+        "4. Code examples": [
+          "class RAG with methods for loading documents, getting relevant docs, generating answers",
+          "code snippet for RAG system"
+        ],
+        "5. Main purpose or use case": "evaluate a RAG system for testing and improving AI applications"
+      },
+      "scraped_at": "2026-01-27 07:08:42"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.15217",
+      "success": true,
+      "execution_time": 7.265973091125488,
+      "data": {
+        "1. Main topic or title": "cs > arXiv:2309.15217",
+        "2. Key concepts or features mentioned": "Automated Evaluation of Retrieval Augmented Generation (RAG) pipelines, with metrics to evaluate retrieval and generation aspects without ground truth.",
+        "3. Important technical details": "Focus on evaluating RAG architectures' retrieval and generation modules, reducing hallucination risks.",
+        "4. Code examples or usage patterns (if any)": "NA",
+        "5. Main purpose or use case": "Faster evaluation cycles of RAG architectures, especially important for fast adoption of LLMs."
+      },
+      "scraped_at": "2026-01-27 07:08:50"
+    }
+  ]
+}

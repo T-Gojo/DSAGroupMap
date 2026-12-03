@@ -1,0 +1,9 @@
+{
+  "model": "ollama/qwen3:0.6b",
+  "url": "https://example.com",
+  "prompt": "Extract all the text content from this webpage.",
+  "execution_time": 3.6787970066070557,
+  "data": {
+    "text": "# Example Domain\n\nThis domain is for use in documentation examples without needing permission.\nAvoid use in operations.\n\nLearn more\n\n"
+  }
+}

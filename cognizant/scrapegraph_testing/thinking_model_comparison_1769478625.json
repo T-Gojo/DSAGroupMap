@@ -1,0 +1,70 @@
+[
+  {
+    "model": "qwen3:0.6b",
+    "type": "Non-thinking (Fast)",
+    "status": "success",
+    "execution_time": 13.2831552028656,
+    "word_count": 47,
+    "data": {
+      "comprehensive_information": {
+        "main_purpose": "Ragas Office Hours...",
+        "key_concepts": [
+          "Experimentation",
+          "Datasets",
+          "Metrics"
+        ],
+        "available_metrics": [
+          "Retrieval Augmented Generation",
+          "Nvidia Metrics",
+          "Agents or Tool Use Cases"
+        ],
+        "how_to_use": "Load datasets, query the RAG system, evaluate responses, and save results.",
+        "saving_results": "Save to CSV in the experiments directory.",
+        "support": "Past improvements and a contact link."
+      }
+    }
+  },
+  {
+    "model": "qwen3:1.7b",
+    "type": "Non-thinking (Balanced)",
+    "status": "success",
+    "execution_time": 32.84112596511841,
+    "word_count": 176,
+    "data": {
+      "main_purpose": "The page provides a simple workflow for evaluating an LLM application using Ragas, focusing on testing and assessing the performance of language models through datasets and evaluation metrics.",
+      "key_concepts": [
+        "Datasets: Used to train and evaluate the LLM.",
+        "Query Engines: Tools to interact with the LLM and generate responses.",
+        "Evaluation Metrics: Measures like DiscreteMetric, Aspect Critique, and custom metrics.",
+        "LLM Integration: Connecting to different LLM providers (e.g., OpenAI, Anthropic, Google, Ollama).",
+        "Pre-Built Metrics: Ragas includes metrics for common tasks like classification and sentiment analysis."
+      ],
+      "metrics": [
+        "DiscreteMetric: Evaluates discrete classification tasks.",
+        "Aspect Critique: Analyzes aspect-based sentiment analysis.",
+        "Custom Metrics: Users can define their own evaluation criteria."
+      ],
+      "usage": [
+        "Initialize LLM providers (e.g., OpenAI, Anthropic, Google, Ollama).",
+        "Load datasets for evaluation.",
+        "Evaluate responses using query engines.",
+        "Save evaluation results to the experiments directory."
+      ],
+      "integration_options": [
+        "Support for multiple LLM providers (OpenAI, Anthropic, Google, Ollama).",
+        "Use of the `llm_factory` to switch between providers."
+      ],
+      "code_examples": [
+        "Setup for OpenAI using `AsyncOpenAI` for async calls.",
+        "Creation of a custom metric for specific evaluation tasks.",
+        "Evaluation of responses using `DiscreteMetric` and saving results to CSV."
+      ]
+    }
+  },
+  {
+    "model": "deepseek-r1:1.5b",
+    "type": "Thinking Model",
+    "status": "not_installed",
+    "message": "Run: ollama pull deepseek-r1:1.5b"
+  }
+]

@@ -1,0 +1,4 @@
+.DS_Store
+fastApiDemo/fastenv/
+__pycache__/
+demos/

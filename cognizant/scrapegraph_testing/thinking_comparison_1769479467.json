@@ -1,0 +1,192 @@
+[
+  {
+    "test_name": "DeepSeek-R1 1.5B WITH Thinking",
+    "model": "deepseek-r1:1.5b",
+    "thinking_enabled": true,
+    "total_time": 74.94459533691406,
+    "avg_time": 37.47229766845703,
+    "successful": 2,
+    "total": 2,
+    "total_words": 60,
+    "avg_words": 30.0,
+    "results": [
+      {
+        "url": "https://docs.ragas.io/en/latest/getstarted/evals/",
+        "success": true,
+        "time": 46.2622709274292,
+        "words": 7,
+        "chars": 74,
+        "has_thinking_traces": false,
+        "data": {
+          "Comprehensive Information Extraction from Website Content": 1.102745683
+        }
+      },
+      {
+        "url": "https://arxiv.org/abs/2309.15217",
+        "success": true,
+        "time": 28.681812286376953,
+        "words": 53,
+        "chars": 441,
+        "has_thinking_traces": false,
+        "data": {
+          "Main Topic": "Ragas: Automated Evaluation of Retrieval Augmented Generation",
+          "Key Features": "Reference-free evaluation framework for retrieval augmented generation focusing on assessing RAG pipelines without ground truth data, evaluating retrieval system's relevance and focus, LLM's ability to exploit retrieved passages, and overall generation quality through metrics that enable fair comparisons between different RAG architectures."
+        }
+      }
+    ]
+  },
+  {
+    "test_name": "DeepSeek-R1 1.5B NO Thinking",
+    "model": "deepseek-r1:1.5b",
+    "thinking_enabled": false,
+    "total_time": 69.43372416496277,
+    "avg_time": 34.716862082481384,
+    "successful": 2,
+    "total": 2,
+    "total_words": 60,
+    "avg_words": 30.0,
+    "results": [
+      {
+        "url": "https://docs.ragas.io/en/latest/getstarted/evals/",
+        "success": true,
+        "time": 36.97287201881409,
+        "words": 7,
+        "chars": 74,
+        "has_thinking_traces": false,
+        "data": {
+          "Comprehensive Information Extraction from Website Content": 1.102745683
+        }
+      },
+      {
+        "url": "https://arxiv.org/abs/2309.15217",
+        "success": true,
+        "time": 32.45956778526306,
+        "words": 53,
+        "chars": 441,
+        "has_thinking_traces": false,
+        "data": {
+          "Main Topic": "Ragas: Automated Evaluation of Retrieval Augmented Generation",
+          "Key Features": "Reference-free evaluation framework for retrieval augmented generation focusing on assessing RAG pipelines without ground truth data, evaluating retrieval system's relevance and focus, LLM's ability to exploit retrieved passages, and overall generation quality through metrics that enable fair comparisons between different RAG architectures."
+        }
+      }
+    ]
+  },
+  {
+    "test_name": "Qwen3 1.7B (Baseline)",
+    "model": "qwen3:1.7b",
+    "thinking_enabled": false,
+    "total_time": 75.5411913394928,
+    "avg_time": 37.7705956697464,
+    "successful": 2,
+    "total": 2,
+    "total_words": 611,
+    "avg_words": 305.5,
+    "results": [
+      {
+        "url": "https://docs.ragas.io/en/latest/getstarted/evals/",
+        "success": true,
+        "time": 40.81241297721863,
+        "words": 229,
+        "chars": 1900,
+        "has_thinking_traces": false,
+        "data": {
+          "main_topic": "Using Ragas for Evaluating LLM Applications",
+          "detailed_description": "Ragas is a framework designed to evaluate and optimize Large Language Models (LLMs) by providing a structured workflow for testing, evaluating, and improving AI applications. The guide outlines a simple, beginner-friendly approach to using Ragas, focusing on minimal setup and quickstart projects. It emphasizes the importance of evaluation metrics, dataset selection, and the integration of pre-built tools to streamline the process.",
+          "key_features": [
+            "Evaluation of LLM performance",
+            "Metrics for model accuracy and quality",
+            "RAG (Retrieval-Augmented Generation) integration",
+            "Support for multiple LLM providers (e.g., OpenAI, Anthropic, Google, Ollama)",
+            "Pre-built evaluation metrics (e.g., DiscreteMetric)"
+          ],
+          "technical_details": {
+            "project_structure": "The guide includes a project structure with components like datasets, experiments, and logs, designed for easy customization and testing.",
+            "code_integration": "The code uses Python modules like `uv` and `pip` for dependency management, and integrates with tools like `transformers` and `llama-index` for model interaction.",
+            "evaluation_process": "The workflow involves defining evaluation goals, selecting datasets, training models, and using pre-built metrics to assess performance."
+          },
+          "use_cases": [
+            "Testing LLMs with minimal setup",
+            "Comparing different models for performance",
+            "Improving AI applications through iterative evaluation"
+          ],
+          "additional_info": {
+            "metrics": "Ragas provides a variety of metrics, including accuracy, coherence, and relevance, which can be customized or pre-defined.",
+            "providers": "Supports OpenAI, Anthropic, Google, and Ollama, with options to configure model parameters and evaluation criteria.",
+            "dataset_selection": "Users can select from pre-defined datasets or create custom ones for specific evaluation goals."
+          }
+        }
+      },
+      {
+        "url": "https://arxiv.org/abs/2309.15217",
+        "success": true,
+        "time": 34.71076774597168,
+        "words": 382,
+        "chars": 2729,
+        "has_thinking_traces": false,
+        "data": {
+          "1. Main topic and detailed description": "Ragas is a framework for reference-free evaluation of Retrieval Augmented Generation (RAG) pipelines. It enables the assessment of RAG systems without relying on ground truth human annotations. RAG systems combine a retrieval module (to fetch relevant context) and an LLM generation module (to generate responses based on the retrieved context). The framework evaluates key dimensions such as retrieval accuracy, LLM's ability to utilize context, and generation quality, facilitating faster evaluation cycles for RAG architectures.",
+          "2. Key features and concepts": "Key features include: (1) Reference-free evaluation without ground truth annotations, (2) Comprehensive metrics for assessing retrieval accuracy, context exploitation, and generation quality, (3) Integration with LLMs to act as a natural language layer between users and databases, (4) Support for evaluating diverse RAG architectures. Concepts involve the interplay between retrieval and generation modules, the importance of context relevance, and the role of evaluation in improving RAG performance.",
+          "3. Technical details and architecture": "The technical architecture of Ragas involves: (1) A retrieval module that selects relevant context passages from a database, (2) An LLM generation module that processes these passages to generate responses, (3) A suite of evaluation metrics that assess the retrieval's ability to identify focused passages, the LLM's fidelity in using these passages, and the quality of generated outputs. The framework is designed to evaluate these dimensions without requiring ground truth annotations, enabling efficient and scalable evaluation of RAG systems.",
+          "4. Code examples with explanations": "The content does not include any code examples. The paper references arXiv identifiers and links to the paper's PDF and HTML versions, but no code snippets or implementation details are provided. Thus, this section is marked as 'NA'.",
+          "5. Use cases and applications": "Ragas is applied in evaluating RAG systems to assess their performance in real-world scenarios. It is particularly useful for scenarios where ground truth annotations are unavailable, such as testing the effectiveness of retrieval modules in diverse contexts or evaluating how well LLMs can utilize context from databases. Applications include improving RAG architectures, ensuring reliability of LLM-generated responses, and accelerating the development of RAG systems.",
+          "6. Installation or setup information": "The content does not provide any installation or setup instructions. The paper focuses on the framework's evaluation capabilities rather than deployment steps. Thus, this section is marked as 'NA'."
+        }
+      }
+    ]
+  },
+  {
+    "test_name": "Qwen3 0.6B (Fast Baseline)",
+    "model": "qwen3:0.6b",
+    "thinking_enabled": false,
+    "total_time": 26.396953105926514,
+    "avg_time": 13.198476552963257,
+    "successful": 2,
+    "total": 2,
+    "total_words": 304,
+    "avg_words": 152.0,
+    "results": [
+      {
+        "url": "https://docs.ragas.io/en/latest/getstarted/evals/",
+        "success": true,
+        "time": 12.097165822982788,
+        "words": 82,
+        "chars": 719,
+        "has_thinking_traces": false,
+        "data": {
+          "main_topic": "Evaluating LLM Applications Using Ragas",
+          "key_features": [
+            "Evaluation metrics: context accuracy, retrieval, and other performance indicators",
+            "Architecture: using different LLM providers and integrating evaluation frameworks"
+          ],
+          "technical_details": [
+            "Architecture: the system uses a combination of LLM models and evaluation metrics to assess performance",
+            "Technical implementation: Python-based code examples in pyproject.toml and evals.py files"
+          ],
+          "use_cases": [
+            "Testing with different LLM providers (e.g., Qwen, GPT-4)",
+            "Using test data to evaluate model performance across various scenarios"
+          ],
+          "installation_info": [
+            "Setup instructions provided in the setup instructions section of the website"
+          ]
+        }
+      },
+      {
+        "url": "https://arxiv.org/abs/2309.15217",
+        "success": true,
+        "time": 14.283889770507812,
+        "words": 222,
+        "chars": 1585,
+        "has_thinking_traces": false,
+        "data": {
+          "Main topic and detailed description": "We introduce Ragas (Retrieval Augmented Generation Assessment), a framework for reference-free evaluation of Retrieval Augmented Generation (RAG) pipelines. RAG systems are composed of a retrieval and an LLM-based generation module, and provide LLMs with knowledge from a reference textual database, which enables them to act as a natural language layer between a user and textual databases, reducing the risk of hallucinations. Evaluating RAG architectures is, however, challenging because there are several dimensions to consider: the ability of the retrieval system to identify relevant and focused context passages, the ability of the LLM to exploit such passages in a faithful way, or the quality of the generation itself.",
+          "Key features and concepts": "The framework introduces metrics to evaluate RAG dimensions without ground truth human annotations. We posit that such a framework can crucially contribute to faster evaluation cycles of RAG architectures, which is especially important given the fast adoption of LLMs.",
+          "Technical details and architecture": "The architecture consists of a retrieval and an LLM-based generation module. The retrieval system identifies relevant context passages, and the LLM leverages these passages for faithful generation.",
+          "Code examples with explanations": "No code examples are provided in the content.",
+          "Use cases and applications": "Applications include evaluating RAG pipelines for retrieval and generation purposes, as discussed in the abstract.",
+          "Installation or setup information": "NA"
+        }
+      }
+    ]
+  }
+]

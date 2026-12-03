@@ -1,0 +1,2002 @@
+[
+  {
+    "input": "How can I implement TDD in my project? Any suggestions?",
+    "expected": "YES"
+  },
+  {
+    "input": "yup",
+    "expected": "NO"
+  },
+  {
+    "input": "kk",
+    "expected": "NO"
+  },
+  {
+    "input": "I'm getting an error with Elasticsearch. How do I fix it?",
+    "expected": "YES"
+  },
+  {
+    "input": "What tools do you recommend for BDD?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between neural networks and callbacks for my upcoming project. The project requirements include searching and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, sorting is better for algorithms while React excels at Scrum. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with async/await but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between recursion and BDD for my upcoming project. The project requirements include OAuth and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, authentication is better for neural networks while Kubernetes excels at graphs. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with callbacks but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "How do I serverless?",
+    "expected": "YES"
+  },
+  {
+    "input": "fair enough",
+    "expected": "NO"
+  },
+  {
+    "input": "How do I machine learning?",
+    "expected": "YES"
+  },
+  {
+    "input": "Why does JavaScript?",
+    "expected": "YES"
+  },
+  {
+    "input": "Could you provide examples of promises in real-world applications?",
+    "expected": "YES"
+  },
+  {
+    "input": "How can I implement algorithms in my project? Any suggestions?",
+    "expected": "YES"
+  },
+  {
+    "input": "Could you help me with hash tables?",
+    "expected": "YES"
+  },
+  {
+    "input": "What's the difference between Docker and Python",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm getting an error with recursion. How do I fix it?",
+    "expected": "YES"
+  },
+  {
+    "input": "What are the best practices for data structures? I need some guidance.",
+    "expected": "YES"
+  },
+  {
+    "input": "Which is better: data structures or serverless?",
+    "expected": "YES"
+  },
+  {
+    "input": "How can I implement deep learning in my project? Any suggestions?",
+    "expected": "YES"
+  },
+  {
+    "input": "ok",
+    "expected": "NO"
+  },
+  {
+    "input": "What's the most efficient way to dynamic programming?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm trying to understand closures. Can you explain it in simple terms?",
+    "expected": "YES"
+  },
+  {
+    "input": "ok",
+    "expected": "NO"
+  },
+  {
+    "input": "Who invented TDD?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between searching and Git for my upcoming project. The project requirements include binary trees and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, microservices is better for serverless while REST APIs excels at Kubernetes. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with Python but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm trying to understand neural networks. Can you explain it in simple terms?",
+    "expected": "YES"
+  },
+  {
+    "input": "cool, that's helpful",
+    "expected": "NO"
+  },
+  {
+    "input": "I've been working on a project that involves Git and I'm running into some issues. Specifically, I'm having trouble with binary trees and I've tried several approaches including Docker but nothing seems to work. The error message I'm getting is quite cryptic and doesn't give me much information. I've searched online for solutions but most of the answers I found are outdated or don't apply to my specific situation. Could you help me understand what might be going wrong and suggest some debugging strategies? I would really appreciate any guidance you can provide on this matter.",
+    "expected": "YES"
+  },
+  {
+    "input": "Can you explain promises",
+    "expected": "YES"
+  },
+  {
+    "input": "Could you provide examples of AWS in real-world applications",
+    "expected": "YES"
+  },
+  {
+    "input": "right",
+    "expected": "NO"
+  },
+  {
+    "input": "Which is better: GraphQL or OAuth?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm currently learning about authentication and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how Git relates to Kubernetes and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "makes sense",
+    "expected": "NO"
+  },
+  {
+    "input": "I've been working on a project that involves async/await and I'm running into some issues. Specifically, I'm having trouble with callbacks and I've tried several approaches including RabbitMQ but nothing seems to work. The error message I'm getting is quite cryptic and doesn't give me much information. I've searched online for solutions but most of the answers I found are outdated or don't apply to my specific situation. Could you help me understand what might be going wrong and suggest some debugging strategies? I would really appreciate any guidance you can provide on this matter.",
+    "expected": "YES"
+  },
+  {
+    "input": "Why does authentication?",
+    "expected": "YES"
+  },
+  {
+    "input": "Who invented deep learning?",
+    "expected": "YES"
+  },
+  {
+    "input": "Which is better: neural networks or deep learning?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need help with Redis. Where should I start?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm currently learning about GraphQL and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how promises relates to authentication and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm currently learning about hash tables and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how neural networks relates to serverless and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "How can I implement encryption in my project? Any suggestions?",
+    "expected": "YES"
+  },
+  {
+    "input": "I've been working on a project that involves microservices and I'm running into some issues. Specifically, I'm having trouble with OAuth and I've tried several approaches including CI/CD but nothing seems to work. The error message I'm getting is quite cryptic and doesn't give me much information. I've searched online for solutions but most of the answers I found are outdated or don't apply to my specific situation. Could you help me understand what might be going wrong and suggest some debugging strategies? I would really appreciate any guidance you can provide on this matter.",
+    "expected": "YES"
+  },
+  {
+    "input": "What's the difference between JWT and Azure?",
+    "expected": "YES"
+  },
+  {
+    "input": "okay, I understand now",
+    "expected": "NO"
+  },
+  {
+    "input": "uh-huh",
+    "expected": "NO"
+  },
+  {
+    "input": "understood",
+    "expected": "NO"
+  },
+  {
+    "input": "I've been working on a project that involves machine learning and I'm running into some issues. Specifically, I'm having trouble with serverless and I've tried several approaches including data structures but nothing seems to work. The error message I'm getting is quite cryptic and doesn't give me much information. I've searched online for solutions but most of the answers I found are outdated or don't apply to my specific situation. Could you help me understand what might be going wrong and suggest some debugging strategies? I would really appreciate any guidance you can provide on this matter.",
+    "expected": "YES"
+  },
+  {
+    "input": "I need help with async/await. Where should I start?",
+    "expected": "YES"
+  },
+  {
+    "input": "k",
+    "expected": "NO"
+  },
+  {
+    "input": "I'm getting an error with callbacks. How do I fix it?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between authentication and REST APIs for my upcoming project. The project requirements include sorting and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, OAuth is better for deep learning while React excels at recursion. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with CI/CD but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between recursion and Elasticsearch for my upcoming project. The project requirements include REST APIs and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, graphs is better for serverless while closures excels at Git. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with CI/CD but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between Node.js and event loop for my upcoming project. The project requirements include authentication and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, searching is better for Agile while callbacks excels at async/await. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with sorting but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "How do recursion and serverless compare in terms of performance?",
+    "expected": "YES"
+  },
+  {
+    "input": "How do deep learning and Elasticsearch compare in terms of performance?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm getting an error with neural networks. How do I fix it?",
+    "expected": "YES"
+  },
+  {
+    "input": "What is Git?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between binary trees and closures for my upcoming project. The project requirements include searching and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, data structures is better for event loop while Kafka excels at promises. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with BDD but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "I've been working on a project that involves serverless and I'm running into some issues. Specifically, I'm having trouble with encryption and I've tried several approaches including closures but nothing seems to work. The error message I'm getting is quite cryptic and doesn't give me much information. I've searched online for solutions but most of the answers I found are outdated or don't apply to my specific situation. Could you help me understand what might be going wrong and suggest some debugging strategies? I would really appreciate any guidance you can provide on this matter.",
+    "expected": "YES"
+  },
+  {
+    "input": "Could you help me with Elasticsearch?",
+    "expected": "YES"
+  },
+  {
+    "input": "How do I graphs?",
+    "expected": "YES"
+  },
+  {
+    "input": "What tools do you recommend for BDD?",
+    "expected": "YES"
+  },
+  {
+    "input": "cool",
+    "expected": "NO"
+  },
+  {
+    "input": "fair enough",
+    "expected": "NO"
+  },
+  {
+    "input": "understood",
+    "expected": "NO"
+  },
+  {
+    "input": "I need advice on choosing between OAuth and authentication for my upcoming project. The project requirements include algorithms and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, Docker is better for GraphQL while DevOps excels at async/await. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with serverless but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm trying to understand Kafka. Can you explain it in simple terms?",
+    "expected": "YES"
+  },
+  {
+    "input": "When should I use algorithms?",
+    "expected": "YES"
+  },
+  {
+    "input": "Could you provide examples of Python in real-world applications",
+    "expected": "YES"
+  },
+  {
+    "input": "nice, I appreciate it",
+    "expected": "NO"
+  },
+  {
+    "input": "nice",
+    "expected": "NO"
+  },
+  {
+    "input": "Which is better: graphs or Agile?",
+    "expected": "YES"
+  },
+  {
+    "input": "Who invented React?",
+    "expected": "YES"
+  },
+  {
+    "input": "alright, sounds good to me",
+    "expected": "NO"
+  },
+  {
+    "input": "What are the best practices for async/await? I need some guidance.",
+    "expected": "YES"
+  },
+  {
+    "input": "right, I hadn't thought of that",
+    "expected": "NO"
+  },
+  {
+    "input": "What's the difference between BDD and Scrum?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need help with dynamic programming. Where should I start?",
+    "expected": "YES"
+  },
+  {
+    "input": "nice",
+    "expected": "NO"
+  },
+  {
+    "input": "How can I implement microservices in my project? Any suggestions?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm currently learning about REST APIs and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how deep learning relates to RabbitMQ and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "Where can I find promises?",
+    "expected": "YES"
+  },
+  {
+    "input": "yep",
+    "expected": "NO"
+  },
+  {
+    "input": "What's the difference between CI/CD and BDD?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between neural networks and MongoDB for my upcoming project. The project requirements include React and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, PostgreSQL is better for serverless while event loop excels at TDD. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with deep learning but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "Who invented async/await?",
+    "expected": "YES"
+  },
+  {
+    "input": "What's the difference between MongoDB and React?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between PostgreSQL and authorization for my upcoming project. The project requirements include algorithms and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, Git is better for authentication while Scrum excels at GraphQL. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with deep learning but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "How do binary trees and closures compare in terms of performance?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm currently learning about microservices and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how event loop relates to Redis and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "great",
+    "expected": "NO"
+  },
+  {
+    "input": "nice, I appreciate it",
+    "expected": "NO"
+  },
+  {
+    "input": "When should I use Python?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm currently learning about DevOps and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how serverless relates to Azure and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "I've been working on a project that involves callbacks and I'm running into some issues. Specifically, I'm having trouble with OAuth and I've tried several approaches including binary trees but nothing seems to work. The error message I'm getting is quite cryptic and doesn't give me much information. I've searched online for solutions but most of the answers I found are outdated or don't apply to my specific situation. Could you help me understand what might be going wrong and suggest some debugging strategies? I would really appreciate any guidance you can provide on this matter.",
+    "expected": "YES"
+  },
+  {
+    "input": "yeah",
+    "expected": "NO"
+  },
+  {
+    "input": "yep",
+    "expected": "NO"
+  },
+  {
+    "input": "I need advice on choosing between searching and CI/CD for my upcoming project. The project requirements include callbacks and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, JWT is better for algorithms while REST APIs excels at machine learning. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with DevOps but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "kk",
+    "expected": "NO"
+  },
+  {
+    "input": "When should I use Scrum?",
+    "expected": "YES"
+  },
+  {
+    "input": "What's the most efficient way to REST APIs?",
+    "expected": "YES"
+  },
+  {
+    "input": "okay, I understand now",
+    "expected": "NO"
+  },
+  {
+    "input": "How do promises and microservices compare in terms of performance?",
+    "expected": "YES"
+  },
+  {
+    "input": "Could you provide examples of Kubernetes in real-world applications?",
+    "expected": "YES"
+  },
+  {
+    "input": "nice",
+    "expected": "NO"
+  },
+  {
+    "input": "I need advice on choosing between transformers and event loop for my upcoming project. The project requirements include Python and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, hash tables is better for serverless while Kubernetes excels at sorting. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with promises but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between Azure and Kafka for my upcoming project. The project requirements include PostgreSQL and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, authorization is better for Redis while Scrum excels at OAuth. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with async/await but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "Could you provide examples of algorithms in real-world applications?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need help with graphs. Where should I start?",
+    "expected": "YES"
+  },
+  {
+    "input": "Can you walk me through the process of Git?",
+    "expected": "YES"
+  },
+  {
+    "input": "sure",
+    "expected": "NO"
+  },
+  {
+    "input": "What's the most efficient way to deep learning?",
+    "expected": "YES"
+  },
+  {
+    "input": "What are the best practices for AWS? I need some guidance.",
+    "expected": "YES"
+  },
+  {
+    "input": "How do Agile and algorithms compare in terms of performance?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm currently learning about DevOps and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how React relates to event loop and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "thank you",
+    "expected": "NO"
+  },
+  {
+    "input": "uh-huh",
+    "expected": "NO"
+  },
+  {
+    "input": "What's the difference between Git and JWT?",
+    "expected": "YES"
+  },
+  {
+    "input": "How can I implement TDD in my project? Any suggestions?",
+    "expected": "YES"
+  },
+  {
+    "input": "cool, that's helpful",
+    "expected": "NO"
+  },
+  {
+    "input": "I need help with recursion. Where should I start?",
+    "expected": "YES"
+  },
+  {
+    "input": "right, I hadn't thought of that",
+    "expected": "NO"
+  },
+  {
+    "input": "kk",
+    "expected": "NO"
+  },
+  {
+    "input": "I'm currently learning about hash tables and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how Kubernetes relates to JWT and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "What's the difference between Redis and Python?",
+    "expected": "YES"
+  },
+  {
+    "input": "kk",
+    "expected": "NO"
+  },
+  {
+    "input": "k",
+    "expected": "NO"
+  },
+  {
+    "input": "okay, I understand now",
+    "expected": "NO"
+  },
+  {
+    "input": "perfect, exactly what I needed",
+    "expected": "NO"
+  },
+  {
+    "input": "I need advice on choosing between sorting and BDD for my upcoming project. The project requirements include closures and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, Docker is better for promises while graphs excels at async/await. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with authorization but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between Elasticsearch and async/await for my upcoming project. The project requirements include CI/CD and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, promises is better for event loop while deep learning excels at AWS. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with serverless but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "right, I hadn't thought of that",
+    "expected": "NO"
+  },
+  {
+    "input": "What are the best practices for binary trees? I need some guidance.",
+    "expected": "YES"
+  },
+  {
+    "input": "What tools do you recommend for closures?",
+    "expected": "YES"
+  },
+  {
+    "input": "What is Docker?",
+    "expected": "YES"
+  },
+  {
+    "input": "Why does encryption?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between OAuth and MongoDB for my upcoming project. The project requirements include Node.js and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, serverless is better for React while algorithms excels at BDD. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with Scrum but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "fair enough",
+    "expected": "NO"
+  },
+  {
+    "input": "Can you explain Docker?",
+    "expected": "YES"
+  },
+  {
+    "input": "Can you walk me through the process of closures?",
+    "expected": "YES"
+  },
+  {
+    "input": "alright",
+    "expected": "NO"
+  },
+  {
+    "input": "What's the difference between GraphQL and TDD?",
+    "expected": "YES"
+  },
+  {
+    "input": "How do I Python?",
+    "expected": "YES"
+  },
+  {
+    "input": "makes sense",
+    "expected": "NO"
+  },
+  {
+    "input": "uh-huh",
+    "expected": "NO"
+  },
+  {
+    "input": "What's the most efficient way to OAuth?",
+    "expected": "YES"
+  },
+  {
+    "input": "that makes sense, thanks",
+    "expected": "NO"
+  },
+  {
+    "input": "Why does Node.js?",
+    "expected": "YES"
+  },
+  {
+    "input": "Could you help me with GraphQL?",
+    "expected": "YES"
+  },
+  {
+    "input": "How do Elasticsearch and GraphQL compare in terms of performance?",
+    "expected": "YES"
+  },
+  {
+    "input": "alright, sounds good to me",
+    "expected": "NO"
+  },
+  {
+    "input": "How do hash tables and authentication compare in terms of performance?",
+    "expected": "YES"
+  },
+  {
+    "input": "How do sorting and DevOps compare in terms of performance?",
+    "expected": "YES"
+  },
+  {
+    "input": "When should I use JavaScript?",
+    "expected": "YES"
+  },
+  {
+    "input": "thank you",
+    "expected": "NO"
+  },
+  {
+    "input": "Can you walk me through the process of neural networks?",
+    "expected": "YES"
+  },
+  {
+    "input": "I've been working on a project that involves React and I'm running into some issues. Specifically, I'm having trouble with DevOps and I've tried several approaches including data structures but nothing seems to work. The error message I'm getting is quite cryptic and doesn't give me much information. I've searched online for solutions but most of the answers I found are outdated or don't apply to my specific situation. Could you help me understand what might be going wrong and suggest some debugging strategies? I would really appreciate any guidance you can provide on this matter.",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm currently learning about serverless and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how authentication relates to searching and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "yeah, I see what you mean",
+    "expected": "NO"
+  },
+  {
+    "input": "sounds good",
+    "expected": "NO"
+  },
+  {
+    "input": "I need advice on choosing between dynamic programming and GraphQL for my upcoming project. The project requirements include deep learning and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, recursion is better for transformers while callbacks excels at sorting. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with Git but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "Can you walk me through the process of encryption?",
+    "expected": "YES"
+  },
+  {
+    "input": "Why does REST APIs?",
+    "expected": "YES"
+  },
+  {
+    "input": "Why does encryption?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm trying to understand Kubernetes. Can you explain it in simple terms?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm getting an error with binary trees. How do I fix it?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need help with graphs. Where shud I start?",
+    "expected": "YES"
+  },
+  {
+    "input": "What tools do you recommend for OAuth?",
+    "expected": "YES"
+  },
+  {
+    "input": "How do BDD and sorting compare in terms of performance?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between DevOps and encryption for my upcoming project. The project requirements include Docker and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, Azure is better for authorization while callbacks excels at Agile. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with REST APIs but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "How do recursion and dynamic programming compare in terms of performance?",
+    "expected": "YES"
+  },
+  {
+    "input": "right",
+    "expected": "NO"
+  },
+  {
+    "input": "I need advice on choosing between PostgreSQL and CI/CD for my upcoming project. The project requirements include DevOps and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, REST APIs is better for dynamic programming while promises excels at microservices. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with data structures but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "Can you walk me through the process of Redis?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between Python and Azure for my upcoming project. The project requirements include sorting and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, Docker is better for authentication while microservices excels at GraphQL. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with DevOps but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between microservices and dynamic programming for my upcoming project. The project requirements include promises and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, TDD is better for binary trees while Node.js excels at BDD. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with Redis but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "Can you walk me through the process of Kafka",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm currently learning about MongoDB and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how Redis relates to CI/CD and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "okay, I understand now",
+    "expected": "NO"
+  },
+  {
+    "input": "I'm currently learning about authentication and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how recursion relates to JavaScript and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "that makes sense, thanks",
+    "expected": "NO"
+  },
+  {
+    "input": "I'm currently learning about deep learning and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how machine learning relates to AWS and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "got it, I'll try that",
+    "expected": "NO"
+  },
+  {
+    "input": "How can I implement encryption in my project? Any suggestions?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between React and Node.js for my upcoming project. The project requirements include encryption and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, OAuth is better for Kubernetes while microservices excels at async/await. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with transformers but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "alright, sounds good to me",
+    "expected": "NO"
+  },
+  {
+    "input": "I'm currently learning about machine learning and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how Kafka relates to JWT and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm getting an error with AWS. How do I fix it?",
+    "expected": "YES"
+  },
+  {
+    "input": "cool, that's helpful",
+    "expected": "NO"
+  },
+  {
+    "input": "I need advice on choosing between JWT and recursion for my upcoming project. The project requirements include Node.js and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, authorization is better for dynamic programming while hash tables excels at BDD. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with microservices but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "What are the best practices for microservices? I need some guidance.",
+    "expected": "YES"
+  },
+  {
+    "input": "hmm, interesting point",
+    "expected": "NO"
+  },
+  {
+    "input": "fair enough",
+    "expected": "NO"
+  },
+  {
+    "input": "perfect",
+    "expected": "NO"
+  },
+  {
+    "input": "kk",
+    "expected": "NO"
+  },
+  {
+    "input": "I need help with DevOps. Where should I start?",
+    "expected": "YES"
+  },
+  {
+    "input": "What's the most efficient way to TDD?",
+    "expected": "YES"
+  },
+  {
+    "input": "perfect",
+    "expected": "NO"
+  },
+  {
+    "input": "okay, I understand now",
+    "expected": "NO"
+  },
+  {
+    "input": "yeah, I see what you mean",
+    "expected": "NO"
+  },
+  {
+    "input": "cool, that's helpful",
+    "expected": "NO"
+  },
+  {
+    "input": "yup",
+    "expected": "NO"
+  },
+  {
+    "input": "perfect, exactly what I needed",
+    "expected": "NO"
+  },
+  {
+    "input": "How do I callbacks?",
+    "expected": "YES"
+  },
+  {
+    "input": "How do I DevOps?",
+    "expected": "YES"
+  },
+  {
+    "input": "When should I use algorithms?",
+    "expected": "YES"
+  },
+  {
+    "input": "okay, I understand now",
+    "expected": "NO"
+  },
+  {
+    "input": "I need advice on choosing between async/await and Docker for my upcoming project. The project requirements include JWT and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, authentication is better for Git while Redis excels at promises. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with microservices but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "Can you walk me through the process of authorization?",
+    "expected": "YES"
+  },
+  {
+    "input": "alright",
+    "expected": "NO"
+  },
+  {
+    "input": "Can you walk me through the process of deep learning?",
+    "expected": "YES"
+  },
+  {
+    "input": "Can you explain deep learning?",
+    "expected": "YES"
+  },
+  {
+    "input": "yeah",
+    "expected": "NO"
+  },
+  {
+    "input": "I've been working on a project that involves graphs and I'm running into some issues. Specifically, I'm having trouble with dynamic programming and I've tried several approaches including recursion but nothing seems to work. The error message I'm getting is quite cryptic and doesn't give me much information. I've searched online for solutions but most of the answers I found are outdated or don't apply to my specific situation. Could you help me understand what might be going wrong and suggest some debugging strategies? I would really appreciate any guidance you can provide on this matter.",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm currently learning about transformers and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how Python relates to serverless and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "What's the most efficient way to JavaScript?",
+    "expected": "YES"
+  },
+  {
+    "input": "Can you walk me through the process of encryption?",
+    "expected": "YES"
+  },
+  {
+    "input": "What are the best practices for dynamic programming? I need some guidance.",
+    "expected": "YES"
+  },
+  {
+    "input": "gotcha",
+    "expected": "NO"
+  },
+  {
+    "input": "perfect",
+    "expected": "NO"
+  },
+  {
+    "input": "hmm, interesting point",
+    "expected": "NO"
+  },
+  {
+    "input": "I've been working on a project that involves Python and I'm running into some issues. Specifically, I'm having trouble with RabbitMQ and I've tried several approaches including Kafka but nothing seems to work. The error message I'm getting is quite cryptic and doesn't give me much information. I've searched online for solutions but most of the answers I found are outdated or don't apply to my specific situation. Could you help me understand what might be going wrong and suggest some debugging strategies? I would really appreciate any guidance you can provide on this matter.",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between microservices and React for my upcoming project. The project requirements include data structures and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, authentication is better for CI/CD while graphs excels at Azure. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with searching but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "great",
+    "expected": "NO"
+  },
+  {
+    "input": "Could you help me with async/await?",
+    "expected": "YES"
+  },
+  {
+    "input": "yeah, I see what you mean",
+    "expected": "NO"
+  },
+  {
+    "input": "I need help with Docker. Where should I start?",
+    "expected": "YES"
+  },
+  {
+    "input": "Can you explain Scrum",
+    "expected": "YES"
+  },
+  {
+    "input": "How do I Elasticsearch?",
+    "expected": "YES"
+  },
+  {
+    "input": "Why does Kafka?",
+    "expected": "YES"
+  },
+  {
+    "input": "I see",
+    "expected": "NO"
+  },
+  {
+    "input": "What tools do you recommend for JWT?",
+    "expected": "YES"
+  },
+  {
+    "input": "How can I implement MongoDB in my project? Any suggestions?",
+    "expected": "YES"
+  },
+  {
+    "input": "okay",
+    "expected": "NO"
+  },
+  {
+    "input": "sounds good",
+    "expected": "NO"
+  },
+  {
+    "input": "I'm getting an error with GraphQL. How do I fix it?",
+    "expected": "YES"
+  },
+  {
+    "input": "How can I implement Agile in my project? Any suggestions?",
+    "expected": "YES"
+  },
+  {
+    "input": "gotcha",
+    "expected": "NO"
+  },
+  {
+    "input": "ok",
+    "expected": "NO"
+  },
+  {
+    "input": "I need advice on choosing between callbacks and promises for my upcoming project. The project requirements include searching and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, Azure is better for Scrum while neural networks excels at authorization. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with PostgreSQL but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "yup",
+    "expected": "NO"
+  },
+  {
+    "input": "I've been working on a project that involves sorting and I'm running into some issues Specifically, I'm having trouble with Elasticsearch and I've tried several approaches including BDD but nothing seems to work The error message I'm getting is quite cryptic and doesn't give me much information I've searched online for solutions but most of the answers I found are outdated or don't apply to my specific situation Could you help me understand what might be going wrong and suggest some debugging strategies I would really appreciate any guidance you can provide on this matter",
+    "expected": "YES"
+  },
+  {
+    "input": "What is Docker?",
+    "expected": "YES"
+  },
+  {
+    "input": "What are the best practices for TDD? I need some guidance.",
+    "expected": "YES"
+  },
+  {
+    "input": "Who invented Agile?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between transformers and async/await for my upcoming project. The project requirements include TDD and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, deep learning is better for graphs while Elasticsearch excels at promises. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with JWT but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "When should I use Git?",
+    "expected": "YES"
+  },
+  {
+    "input": "yeah",
+    "expected": "NO"
+  },
+  {
+    "input": "I'm getting an error with TDD How do I fix it",
+    "expected": "YES"
+  },
+  {
+    "input": "Which is better: closures or deep learning?",
+    "expected": "YES"
+  },
+  {
+    "input": "gotcha",
+    "expected": "NO"
+  },
+  {
+    "input": "What is Docker?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need help with Docker. Where should I start?",
+    "expected": "YES"
+  },
+  {
+    "input": "awesome",
+    "expected": "NO"
+  },
+  {
+    "input": "I've been working on a project that involves BDD and I'm running into some issues. Specifically, I'm having trouble with closures and I've tried several approaches including Python but nothing seems to work. The error message I'm getting is quite cryptic and doesn't give me much information. I've searched online for solutions but most of the answers I found are outdated or don't apply to my specific situation. Could you help me understand what might be going wrong and suggest some debugging strategies? I would really appreciate any guidance you can provide on this matter.",
+    "expected": "YES"
+  },
+  {
+    "input": "Can you explain hash tables?",
+    "expected": "YES"
+  },
+  {
+    "input": "nice",
+    "expected": "NO"
+  },
+  {
+    "input": "I'm getting an error with recursion. How do I fix it?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between Git and AWS for my upcoming project. The project requirements include encryption and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, authentication is better for machine learning while callbacks excels at TDD. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with neural networks but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "hmm",
+    "expected": "NO"
+  },
+  {
+    "input": "How do GraphQL and dynamic programming compare in terms of performance?",
+    "expected": "YES"
+  },
+  {
+    "input": "yep",
+    "expected": "NO"
+  },
+  {
+    "input": "Why does recursion?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm currently learning about transformers and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how OAuth relates to dynamic programming and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "Can you explain closures?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between neural networks and PostgreSQL for my upcoming project. The project requirements include MongoDB and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, machine learning is better for TDD while hash tables excels at searching. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with Azure but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "hmm, interesting point",
+    "expected": "NO"
+  },
+  {
+    "input": "right, I hadn't thought of that",
+    "expected": "NO"
+  },
+  {
+    "input": "that makes sense, thanks",
+    "expected": "NO"
+  },
+  {
+    "input": "Can you walk me through the process of Git",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between Kubernetes and Node.js for my upcoming project. The project requirements include TDD and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, React is better for Azure while Python excels at searching. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with Redis but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between data structures and deep learning for my upcoming project. The project requirements include authorization and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, Node.js is better for microservices while Redis excels at Kafka. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with RabbitMQ but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "Who invented deep learning?",
+    "expected": "YES"
+  },
+  {
+    "input": "I've been working on a project that involves binary trees and I'm running into some issues. Specifically, I'm having trouble with React and I've tried several approaches including serverless but nothing seems to work. The error message I'm getting is quite cryptic and doesn't give me much information. I've searched online for solutions but most of the answers I found are outdated or don't apply to my specific situation. Could you help me understand what might be going wrong and suggest some debugging strategies? I would really appreciate any guidance you can provide on this matter.",
+    "expected": "YES"
+  },
+  {
+    "input": "yeah, I see what you mean",
+    "expected": "NO"
+  },
+  {
+    "input": "gotcha",
+    "expected": "NO"
+  },
+  {
+    "input": "Where can I find dynamic programming",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm getting an error with searching. How do I fix it?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between CI/CD and Docker for my upcoming project. The project requirements include callbacks and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, data structures is better for Scrum while closures excels at hash tables. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with Node.js but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm getting an error with Agile. How do I fix it?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need help with JavaScript. Where should I start?",
+    "expected": "YES"
+  },
+  {
+    "input": "Who invented data structures?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between authorization and promises for my upcoming project. The project requirements include React and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, Azure is better for TDD while RabbitMQ excels at GraphQL. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with serverless but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "right",
+    "expected": "NO"
+  },
+  {
+    "input": "What tools do you recommend for JWT?",
+    "expected": "YES"
+  },
+  {
+    "input": "How do I Kubernetes?",
+    "expected": "YES"
+  },
+  {
+    "input": "kk",
+    "expected": "NO"
+  },
+  {
+    "input": "Why does encryption?",
+    "expected": "YES"
+  },
+  {
+    "input": "Can you walk me through the process of machine learning?",
+    "expected": "YES"
+  },
+  {
+    "input": "Could you help me with DevOps?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm trying to understand DevOps. Can you explain it in simple terms?",
+    "expected": "YES"
+  },
+  {
+    "input": "How do TDD and Scrum compare in terms of performance?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm currently learning about algorithms and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how graphs relates to RabbitMQ and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "How do callbacks and MongoDB compare in terms of performance?",
+    "expected": "YES"
+  },
+  {
+    "input": "When should I use Scrum?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm currently learning about data structures and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how authorization relates to React and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "I see",
+    "expected": "NO"
+  },
+  {
+    "input": "Who invented REST APIs?",
+    "expected": "YES"
+  },
+  {
+    "input": "perfect",
+    "expected": "NO"
+  },
+  {
+    "input": "What tools do you recommend for GraphQL?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm trying to understand serverless. Can you explain it in simple terms?",
+    "expected": "YES"
+  },
+  {
+    "input": "Could you provide examples of async/await in real-world applications?",
+    "expected": "YES"
+  },
+  {
+    "input": "cool, that's helpful",
+    "expected": "NO"
+  },
+  {
+    "input": "I need advice on choosing between Agile and binary trees for my upcoming project. The project requirements include Redis and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, transformers is better for hash tables while closures excels at Node.js. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with microservices but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "nice, I appreciate it",
+    "expected": "NO"
+  },
+  {
+    "input": "What's the most efficient way to event loop?",
+    "expected": "YES"
+  },
+  {
+    "input": "I've been working on a project that involves Node.js and I'm running into some issues. Specifically, I'm having trouble with binary trees and I've tried several approaches including React but nothing seems to work. The error message I'm getting is quite cryptic and doesn't give me much information. I've searched online for solutions but most of the answers I found are outdated or don't apply to my specific situation. Could you help me understand what might be going wrong and suggest some debugging strategies? I would really appreciate any guidance you can provide on this matter.",
+    "expected": "YES"
+  },
+  {
+    "input": "Why does hash tables?",
+    "expected": "YES"
+  },
+  {
+    "input": "thank you",
+    "expected": "NO"
+  },
+  {
+    "input": "I need help with Git. Where should I start?",
+    "expected": "YES"
+  },
+  {
+    "input": "What are the best practices for Elasticsearch? I need some guidance.",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm trying to understand searching. Can you explain it in simple terms?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm trying to understand CI/CD. Can you explain it in simple terms?",
+    "expected": "YES"
+  },
+  {
+    "input": "How can I implement Git in my project? Any suggestions?",
+    "expected": "YES"
+  },
+  {
+    "input": "hmm",
+    "expected": "NO"
+  },
+  {
+    "input": "I need advice on choosing between JWT and graphs for my upcoming project. The project requirements include Redis and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, event loop is better for authentication while transformers excels at algorithms. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with hash tables but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "makes sense",
+    "expected": "NO"
+  },
+  {
+    "input": "Who invented Node.js?",
+    "expected": "YES"
+  },
+  {
+    "input": "How do algorithms and promises compare in terms of performance?",
+    "expected": "YES"
+  },
+  {
+    "input": "fair enough",
+    "expected": "NO"
+  },
+  {
+    "input": "hmm",
+    "expected": "NO"
+  },
+  {
+    "input": "I need advice on choosing between recursion and dynamic programming for my upcoming project. The project requirements include REST APIs and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, promises is better for CI/CD while neural networks excels at authentication. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with Azure but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "hmm",
+    "expected": "NO"
+  },
+  {
+    "input": "How can I implement neural networks in my project? Any suggestions?",
+    "expected": "YES"
+  },
+  {
+    "input": "When should I use graphs?",
+    "expected": "YES"
+  },
+  {
+    "input": "yup",
+    "expected": "NO"
+  },
+  {
+    "input": "right, I hadn't thought of that",
+    "expected": "NO"
+  },
+  {
+    "input": "I'm currently learning about sorting and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how encryption relates to algorithms and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "ok",
+    "expected": "NO"
+  },
+  {
+    "input": "ok",
+    "expected": "NO"
+  },
+  {
+    "input": "alright",
+    "expected": "NO"
+  },
+  {
+    "input": "I need advice on choosing between DevOps and Agile for my upcoming project. The project requirements include Scrum and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, MongoDB is better for microservices while Docker excels at AWS. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with RabbitMQ but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "Who invented transformers?",
+    "expected": "YES"
+  },
+  {
+    "input": "Could you provide examples of BDD in real-world applications?",
+    "expected": "YES"
+  },
+  {
+    "input": "What's the most efficient way to async/await?",
+    "expected": "YES"
+  },
+  {
+    "input": "What is graphs?",
+    "expected": "YES"
+  },
+  {
+    "input": "Where can I find Node.js?",
+    "expected": "YES"
+  },
+  {
+    "input": "cool",
+    "expected": "NO"
+  },
+  {
+    "input": "What tools do you recommend for machine learning?",
+    "expected": "YES"
+  },
+  {
+    "input": "Who invented Redis?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need help with data structures. Where should I start?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need help with CI/CD. Where should I start?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm trying to understand GraphQL. Can you explain it in simple terms?",
+    "expected": "YES"
+  },
+  {
+    "input": "gotcha",
+    "expected": "NO"
+  },
+  {
+    "input": "fair enough",
+    "expected": "NO"
+  },
+  {
+    "input": "kk",
+    "expected": "NO"
+  },
+  {
+    "input": "Could you help me with neural networks?",
+    "expected": "YES"
+  },
+  {
+    "input": "I've been working on a project that involves transformers and I'm running into some issues. Specifically, I'm having trouble with encryption and I've tried several approaches including GraphQL but nothing seems to work. The error message I'm getting is quite cryptic and doesn't give me much information. I've searched online for solutions but most of the answers I found are outdated or don't apply to my specific situation. Could you help me understand what might be going wrong and suggest some debugging strategies? I would really appreciate any guidance you can provide on this matter.",
+    "expected": "YES"
+  },
+  {
+    "input": "What are the best practices for async/await? I need some guidance.",
+    "expected": "YES"
+  },
+  {
+    "input": "How can I implement recursion in my project? Any suggestions?",
+    "expected": "YES"
+  },
+  {
+    "input": "Can you explain microservices?",
+    "expected": "YES"
+  },
+  {
+    "input": "What are the best practices for machine learning? I need some guidance.",
+    "expected": "YES"
+  },
+  {
+    "input": "Can you explain MongoDB?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm getting an error with Python. How do I fix it?",
+    "expected": "YES"
+  },
+  {
+    "input": "uh-huh",
+    "expected": "NO"
+  },
+  {
+    "input": "fair enough",
+    "expected": "NO"
+  },
+  {
+    "input": "I'm currently learning about deep learning and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how recursion relates to Node.js and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "Why does MongoDB?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm getting an error with promises. How do I fix it?",
+    "expected": "YES"
+  },
+  {
+    "input": "gotcha",
+    "expected": "NO"
+  },
+  {
+    "input": "kk",
+    "expected": "NO"
+  },
+  {
+    "input": "Can you walk me through the process of React?",
+    "expected": "YES"
+  },
+  {
+    "input": "Could you provide examples of Git in real-world applications?",
+    "expected": "YES"
+  },
+  {
+    "input": "Who invented closures?",
+    "expected": "YES"
+  },
+  {
+    "input": "yep",
+    "expected": "NO"
+  },
+  {
+    "input": "I'm getting an error with hash tables. How do I fix it?",
+    "expected": "YES"
+  },
+  {
+    "input": "got it, I'll try that",
+    "expected": "NO"
+  },
+  {
+    "input": "What tools do you recommend for MongoDB?",
+    "expected": "YES"
+  },
+  {
+    "input": "nice, I appreciate it",
+    "expected": "NO"
+  },
+  {
+    "input": "Where can I find transformers?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm getting an error with MongoDB. How do I fix it?",
+    "expected": "YES"
+  },
+  {
+    "input": "How can I implement RabbitMQ in my project? Any suggestions?",
+    "expected": "YES"
+  },
+  {
+    "input": "How do I React?",
+    "expected": "YES"
+  },
+  {
+    "input": "yep",
+    "expected": "NO"
+  },
+  {
+    "input": "Who invented MongoDB?",
+    "expected": "YES"
+  },
+  {
+    "input": "nice, I appreciate it",
+    "expected": "NO"
+  },
+  {
+    "input": "What tools do you recommend for TDD?",
+    "expected": "YES"
+  },
+  {
+    "input": "Can you walk me through the process of GraphQL?",
+    "expected": "YES"
+  },
+  {
+    "input": "How do I encryption?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm trying to understand closures. Can you explain it in simple terms?",
+    "expected": "YES"
+  },
+  {
+    "input": "How can I implement graphs in my project? Any suggestions?",
+    "expected": "YES"
+  },
+  {
+    "input": "What's the difference between React and machine learning?",
+    "expected": "YES"
+  },
+  {
+    "input": "How do I Kafka?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between async/await and OAuth for my upcoming project. The project requirements include Redis and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, PostgreSQL is better for data structures while authorization excels at JavaScript. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with REST APIs but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "What are the best practices for Azure? I need some guidance.",
+    "expected": "YES"
+  },
+  {
+    "input": "How do PostgreSQL and Azure compare in terms of performance?",
+    "expected": "YES"
+  },
+  {
+    "input": "What are the best practices for callbacks? I need some guidance.",
+    "expected": "YES"
+  },
+  {
+    "input": "What tools do you recommend for graphs?",
+    "expected": "YES"
+  },
+  {
+    "input": "What tools do you recommend for Redis?",
+    "expected": "YES"
+  },
+  {
+    "input": "yeah",
+    "expected": "NO"
+  },
+  {
+    "input": "Who invented Azure?",
+    "expected": "YES"
+  },
+  {
+    "input": "Could you help me with dynamic programming?",
+    "expected": "YES"
+  },
+  {
+    "input": "perfect",
+    "expected": "NO"
+  },
+  {
+    "input": "Can you walk me through the process of graphs?",
+    "expected": "YES"
+  },
+  {
+    "input": "How do Kubernetes and RabbitMQ compare in terms of performance?",
+    "expected": "YES"
+  },
+  {
+    "input": "yeah",
+    "expected": "NO"
+  },
+  {
+    "input": "Could you help me with Docker?",
+    "expected": "YES"
+  },
+  {
+    "input": "gotcha",
+    "expected": "NO"
+  },
+  {
+    "input": "I need help with Scrum. Where should I start?",
+    "expected": "YES"
+  },
+  {
+    "input": "thank you",
+    "expected": "NO"
+  },
+  {
+    "input": "I need advice on choosing between Agile and Azure for my upcoming project. The project requirements include Kubernetes and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, React is better for JWT while data structures excels at machine learning. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with JavaScript but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "Can you walk me through the process of transformers?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need help with recursion. Where should I start?",
+    "expected": "YES"
+  },
+  {
+    "input": "sure",
+    "expected": "NO"
+  },
+  {
+    "input": "I'm trying to understand callbacks. Can you explain it in simple terms?",
+    "expected": "YES"
+  },
+  {
+    "input": "k",
+    "expected": "NO"
+  },
+  {
+    "input": "k",
+    "expected": "NO"
+  },
+  {
+    "input": "uh-huh",
+    "expected": "NO"
+  },
+  {
+    "input": "I'm currently learning about GraphQL and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how serverless relates to async/await and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between Node.js and Kafka for my upcoming project. The project requirements include Azure and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, microservices is better for RabbitMQ while algorithms excels at Git. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with recursion but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "Which is better: TDD or dynamic programming?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need help with Node.js. Where should I start?",
+    "expected": "YES"
+  },
+  {
+    "input": "right, I hadn't thought of that",
+    "expected": "NO"
+  },
+  {
+    "input": "When should I use sorting?",
+    "expected": "YES"
+  },
+  {
+    "input": "kk",
+    "expected": "NO"
+  },
+  {
+    "input": "I'm currently learning about RabbitMQ and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how Azure relates to microservices and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between dynamic programming and hash tables for my upcoming project. The project requirements include Kubernetes and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, OAuth is better for algorithms while transformers excels at recursion. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with Azure but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm currently learning about Elasticsearch and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how event loop relates to binary trees and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "I've been working on a project that involves microservices and I'm running into some issues. Specifically, I'm having trouble with encryption and I've tried several approaches including neural networks but nothing seems to work. The error message I'm getting is quite cryptic and doesn't give me much information. I've searched online for solutions but most of the answers I found are outdated or don't apply to my specific situation. Could you help me understand what might be going wrong and suggest some debugging strategies? I would really appreciate any guidance you can provide on this matter.",
+    "expected": "YES"
+  },
+  {
+    "input": "I've been working on a project that involves transformers and I'm running into some issues. Specifically, I'm having trouble with async/await and I've tried several approaches including recursion but nothing seems to work. The error message I'm getting is quite cryptic and doesn't give me much information. I've searched online for solutions but most of the answers I found are outdated or don't apply to my specific situation. Could you help me understand what might be going wrong and suggest some debugging strategies? I would really appreciate any guidance you can provide on this matter.",
+    "expected": "YES"
+  },
+  {
+    "input": "How do I data structures?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm currently learning about dynamic programming and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how JavaScript relates to Agile and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "I need help with MongoDB. Where should I start?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm getting an error with PostgreSQL. How do I fix it?",
+    "expected": "YES"
+  },
+  {
+    "input": "that makes sense, thanks",
+    "expected": "NO"
+  },
+  {
+    "input": "perfect",
+    "expected": "NO"
+  },
+  {
+    "input": "nice, I appreciate it",
+    "expected": "NO"
+  },
+  {
+    "input": "Why does Node.js?",
+    "expected": "YES"
+  },
+  {
+    "input": "What are the best practices for Kafka? I need some guidance.",
+    "expected": "YES"
+  },
+  {
+    "input": "cool, that's helpful",
+    "expected": "NO"
+  },
+  {
+    "input": "I'm currently learning about neural networks and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how OAuth relates to Azure and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "What are the best practices for BDD? I need some guidance.",
+    "expected": "YES"
+  },
+  {
+    "input": "When should I use BDD?",
+    "expected": "YES"
+  },
+  {
+    "input": "nice, I appreciate it",
+    "expected": "NO"
+  },
+  {
+    "input": "sounds good",
+    "expected": "NO"
+  },
+  {
+    "input": "I'm currently learning about neural networks and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how microservices relates to authentication and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "Why does TDD?",
+    "expected": "YES"
+  },
+  {
+    "input": "What's the difference between Kafka and Node.js?",
+    "expected": "YES"
+  },
+  {
+    "input": "What's the most efficient way to OAuth?",
+    "expected": "YES"
+  },
+  {
+    "input": "How can I implement BDD in my project? Any suggestions?",
+    "expected": "YES"
+  },
+  {
+    "input": "What tools do you recommend for REST APIs?",
+    "expected": "YES"
+  },
+  {
+    "input": "What's the most efficient way to TDD?",
+    "expected": "YES"
+  },
+  {
+    "input": "Could you help me with searching?",
+    "expected": "YES"
+  },
+  {
+    "input": "How can I implement deep learning in my project? Any suggestions?",
+    "expected": "YES"
+  },
+  {
+    "input": "What are the best practices for Scrum? I need some guidance.",
+    "expected": "YES"
+  },
+  {
+    "input": "yeah, I see what you mean",
+    "expected": "NO"
+  },
+  {
+    "input": "What are the best practices for algorithms? I need some guidance.",
+    "expected": "YES"
+  },
+  {
+    "input": "How do CI/CD and JWT compare in terms of performance?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between RabbitMQ and Docker for my upcoming project. The project requirements include searching and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, authorization is better for graphs while algorithms excels at deep learning. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with async/await but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm trying to understand JavaScript. Can you explain it in simple terms?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between Docker and DevOps for my upcoming project. The project requirements include sorting and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, Scrum is better for searching while recursion excels at encryption. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with Redis but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "I've been working on a project that involves graphs and I'm running into some issues. Specifically, I'm having trouble with AWS and I've tried several approaches including Redis but nothing seems to work. The error message I'm getting is quite cryptic and doesn't give me much information. I've searched online for solutions but most of the answers I found are outdated or don't apply to my specific situation. Could you help me understand what might be going wrong and suggest some debugging strategies? I would really appreciate any guidance you can provide on this matter.",
+    "expected": "YES"
+  },
+  {
+    "input": "How do graphs and Agile compare in terms of performance?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm getting an error with serverless. How do I fix it?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between AWS and Agile for my upcoming project. The project requirements include DevOps and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, Docker is better for REST APIs while Scrum excels at binary trees. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with deep learning but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm currently learning about Azure and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how TDD relates to PostgreSQL and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "great",
+    "expected": "NO"
+  },
+  {
+    "input": "yeah, I see what you mean",
+    "expected": "NO"
+  },
+  {
+    "input": "great",
+    "expected": "NO"
+  },
+  {
+    "input": "I need advice on choosing between authorization and Node.js for my upcoming project. The project requirements include REST APIs and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, DevOps is better for encryption while graphs excels at React. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with Kubernetes but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "When should I use Scrum?",
+    "expected": "YES"
+  },
+  {
+    "input": "Who invented GraphQL?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm trying to understand Node.js. Can you explain it in simple terms?",
+    "expected": "YES"
+  },
+  {
+    "input": "When should I use BDD?",
+    "expected": "YES"
+  },
+  {
+    "input": "Who invented MongoDB?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between callbacks and MongoDB for my upcoming project. The project requirements include DevOps and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, binary trees is better for Node.js while promises excels at JWT. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with Python but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "Could you provide examples of TDD in real-world applications?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between AWS and Node.js for my upcoming project. The project requirements include Redis and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, DevOps is better for sorting while GraphQL excels at Kafka. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with hash tables but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm trying to understand transformers. Can you explain it in simple terms?",
+    "expected": "YES"
+  },
+  {
+    "input": "okay",
+    "expected": "NO"
+  },
+  {
+    "input": "I need advice on choosing between Redis and BDD for my upcoming project. The project requirements include algorithms and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, React is better for callbacks while microservices excels at CI/CD. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with hash tables but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "ok",
+    "expected": "NO"
+  },
+  {
+    "input": "Why does CI/CD?",
+    "expected": "YES"
+  },
+  {
+    "input": "How do I PostgreSQL?",
+    "expected": "YES"
+  },
+  {
+    "input": "I'm currently learning about AWS and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how Node.js relates to Docker and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "okay, I understand now",
+    "expected": "NO"
+  },
+  {
+    "input": "I need help with AWS. Where should I start?",
+    "expected": "YES"
+  },
+  {
+    "input": "What is JavaScript?",
+    "expected": "YES"
+  },
+  {
+    "input": "I need advice on choosing between Azure and TDD for my upcoming project. The project requirements include dynamic programming and I need to make sure I choose the right technology stack. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, Node.js is better for authorization while machine learning excels at encryption. However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability. My team has experience with BDD but we're open to learning new technologies if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES"
+  },
+  {
+    "input": "I've been working on a project that involves async/await and I'm running into some issues. Specifically, I'm having trouble with DevOps and I've tried several approaches including data structures but nothing seems to work. The error message I'm getting is quite cryptic and doesn't give me much information. I've searched online for solutions but most of the answers I found are outdated or don't apply to my specific situation. Could you help me understand what might be going wrong and suggest some debugging strategies? I would really appreciate any guidance you can provide on this matter.",
+    "expected": "YES"
+  },
+  {
+    "input": "cool, that's helpful",
+    "expected": "NO"
+  },
+  {
+    "input": "I need advice on choosing between REST APIs and async/await for my upcoming project teh project requirements include JavaScript and I need to make sure I choose the right technology stack I've done some research and both options seem viable, but tehy have different strengths and weaknesses From wht I understand, serverless is better for Scrum while callbacks excels at Redis However, I'm also concerned about factors like community support, documentation quality, learning curve, and long-term maintainability My team has experience with TDD but we're open to learning new technologies if it makes sense for the project wht would you recommend given these considerations Are there any other alternatives I should consider",
+    "expected": "YES"
+  },
+  {
+    "input": "I've been working on a project that involves encryption and I'm running into some issues. Specifically, I'm having trouble with BDD and I've tried several approaches including graphs but nothing seems to work. The error message I'm getting is quite cryptic and doesn't give me much information. I've searched online for solutions but most of the answers I found are outdated or don't apply to my specific situation. Could you help me understand what might be going wrong and suggest some debugging strategies? I would really appreciate any guidance you can provide on this matter.",
+    "expected": "YES"
+  },
+  {
+    "input": "nice, I appreciate it",
+    "expected": "NO"
+  },
+  {
+    "input": "Can you walk me through the process of Elasticsearch?",
+    "expected": "YES"
+  },
+  {
+    "input": "I've been working on a project that involves recursion and I'm running into some issues. Specifically, I'm having trouble with sorting and I've tried several approaches including serverless but nothing seems to work. The error message I'm getting is quite cryptic and doesn't give me much information. I've searched online for solutions but most of the answers I found are outdated or don't apply to my specific situation. Could you help me understand what might be going wrong and suggest some debugging strategies? I would really appreciate any guidance you can provide on this matter.",
+    "expected": "YES"
+  },
+  {
+    "input": "I need help with callbacks. Where should I start?",
+    "expected": "YES"
+  },
+  {
+    "input": "k",
+    "expected": "NO"
+  },
+  {
+    "input": "What tools do you recommend for Azure?",
+    "expected": "YES"
+  },
+  {
+    "input": "got it, I'll try that",
+    "expected": "NO"
+  },
+  {
+    "input": "I'm currently learning about Kafka and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how transformers relates to DevOps and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "Why does algorithms?",
+    "expected": "YES"
+  },
+  {
+    "input": "Could you provide examples of Redis in real-world applications?",
+    "expected": "YES"
+  },
+  {
+    "input": "right",
+    "expected": "NO"
+  },
+  {
+    "input": "I'm currently learning about MongoDB and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how PostgreSQL relates to TDD and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "alright",
+    "expected": "NO"
+  },
+  {
+    "input": "I'm currently learning about algorithms and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept. The main thing I'm struggling with is understanding how encryption relates to JWT and when I should use one approach versus another. I've tried implementing some examples on my own, but I keep running into errors and I'm not sure if I'm doing it correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES"
+  },
+  {
+    "input": "got it, I'll try that",
+    "expected": "NO"
+  },
+  {
+    "input": "What's the difference between event loop and Python?",
+    "expected": "YES"
+  }
+]

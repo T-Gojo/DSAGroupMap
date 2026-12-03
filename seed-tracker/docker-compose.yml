@@ -1,0 +1,13 @@
+services:
+  nocodb:
+    image: nocodb/nocodb:latest
+    container_name: seed-tracker-nocodb
+    restart: unless-stopped
+    ports:
+      - "9080:8080"
+    volumes:
+      - nc_data:/usr/app/data
+
+volumes:
+  nc_data:
+

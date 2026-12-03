@@ -1,0 +1,243 @@
+{
+  "Qwen3 1.7B - Baseline (Sequential)": {
+    "model": "qwen3:1.7b",
+    "thinking": false,
+    "parallel": false,
+    "total_time": 131.06213188171387,
+    "avg_time": 26.212426376342773,
+    "successful": 5,
+    "total_words": 612,
+    "results": [
+      {
+        "url": "https://langfuse.com/guides/cookbook/evaluation_of_rag_with_ragas",
+        "test": "Qwen3 1.7B - Baseline (Sequential)",
+        "success": true,
+        "time": 19.170355081558228,
+        "words": 91,
+        "data": {
+          "answer": "The page is helpful and provides a comprehensive guide on evaluating models using Langfuse with LangChain. Key sections include: 1. **Platform**: Langfuse is a cloud-based platform for model evaluation. 2. **Integrations**: Supports LangChain for model evaluation. 3. **Resources**: Includes example code for creating traces, scoring, and using datasets. 4. **About**: Explains the purpose of the guide. 5. **Legal**: Mentions compliance with AI regulations. The guide walks through steps like creating traces, scoring models, and using datasets for evaluation. It is well-structured and covers essential aspects of model evaluation with Langfuse."
+        }
+      },
+      {
+        "url": "https://github.com/vibrantlabsai/ragas",
+        "test": "Qwen3 1.7B - Baseline (Sequential)",
+        "success": true,
+        "time": 28.335521697998047,
+        "words": 136,
+        "data": {
+          "main_topic_and_description": "Supercharge Your LLM Application Evaluations 🚀",
+          "key_features_and_concepts": [
+            "Objective Metrics: Evaluate your LLM applications with precision using both LLM-based and traditional metrics.",
+            "Test Data Generation: Automatically create comprehensive test datasets covering a wide range of scenarios.",
+            "Seamless Integrations: Works flawlessly with popular LLM frameworks like LangChain and major observability tools.",
+            "Build feedback loops: Leverage production data to continually improve your LLM applications."
+          ],
+          "technical_details": "Installation: Pypi (pip install ragas) or source (pip install git+https://github.com/vibrantlabsai/ragas). Example uses AsyncOpenAI for LLM integration. Code examples include metrics like DiscreteMetric for evaluating summaries.",
+          "code_examples": "Python code snippet using ragas to evaluate an LLM application with metrics like DiscreteMetric, including setup for AsyncOpenAI and evaluation of a response.",
+          "use_cases": "Evaluate LLM applications for production, generate test datasets, integrate with frameworks, and improve AI applications. Example use case: evaluating an LLM's summary accuracy."
+        }
+      },
+      {
+        "url": "https://docs.ragas.io/en/latest/getstarted/evals/",
+        "test": "Qwen3 1.7B - Baseline (Sequential)",
+        "success": true,
+        "time": 31.31268000602722,
+        "words": 111,
+        "data": {
+          "Main Topic": "Evaluate a simple LLM application",
+          "Description": "A guide to setting up Evals for AI applications",
+          "Key Features": [
+            "Installation",
+            "Evaluation workflows",
+            "Metrics",
+            "Datasets",
+            "LLM providers"
+          ],
+          "Technical Details": [
+            "Setup steps for the project",
+            "Use of different LLM clients",
+            "Structure of evaluation dataset",
+            "Metrics for evaluation",
+            "Evaluation process"
+          ],
+          "Answer": "The guide provides a comprehensive framework for evaluating simple LLM applications using Evals. Key steps include: 1) Installation of required dependencies, 2) Configuration of evaluation workflows, 3) Utilization of diverse LLM providers, 4) Definition of evaluation datasets, and 5) Implementation of metrics for assessing model performance. Technical details cover setup procedures, dataset structures, and evaluation methodologies, ensuring flexibility in evaluating different AI applications."
+        }
+      },
+      {
+        "url": "https://docs.ragas.io/en/stable/getstarted/rag_eval/",
+        "test": "Qwen3 1.7B - Baseline (Sequential)",
+        "success": true,
+        "time": 29.549993991851807,
+        "words": 150,
+        "data": {
+          "Main topic and description": "Evaluate a simple RAG system using the ragas library. The guide explains how to build and evaluate a RAG system for AI applications, focusing on metrics like Context Precision, Context Recall, and Faithfulness.",
+          "Key features and concepts": [
+            "RAG system evaluation",
+            "Metrics: Context Precision, Context Recall, Context Entities Recall, Noise Sensitivity, Response Relevancy, Faithfulness",
+            "Language model integration (e.g., LangChain with OpenAI embeddings)",
+            "Evaluation metrics: LLM Context Recall, Faithfulness, Factual Correctness",
+            "Integration with different models and frameworks"
+          ],
+          "Technical details": {
+            "Libraries used": "langchain_openai, OpenAIEmbeddings",
+            "Evaluation process": "Using metrics like LLM Context Recall, Faithfulness, Factual Correctness",
+            "Code example": "Python code for RAG system with load_documents, generate_answer, and evaluation"
+          },
+          "Code examples": "The provided Python code demonstrates building a RAG system, loading documents, and generating answers with evaluation metrics.",
+          "Use cases": [
+            "Evaluating RAG systems for AI applications",
+            "Improving AI applications using evals (evaluation loops)",
+            "Integrating RAG systems with different models and frameworks"
+          ]
+        }
+      },
+      {
+        "url": "https://arxiv.org/abs/2309.15217",
+        "test": "Qwen3 1.7B - Baseline (Sequential)",
+        "success": true,
+        "time": 22.666671991348267,
+        "words": 124,
+        "data": {
+          "1. Main topic and description": "Ragas: Automated Evaluation of Retrieval Augmented Generation (RAG) frameworks for reference-free evaluation of RAG pipelines. This framework enables LLMs to access knowledge from textual databases, reducing hallucinations.",
+          "2. Key features and concepts": "Key features include reference-free evaluation, integration of retrieval and LLM modules, and reduction of hallucinations. Concepts involve retrieval augmentation, LLMs, and evaluation metrics for RAG architectures.",
+          "3. Technical details": "Technical details include the arXiv identifier arXiv:2309.15217, submission dates (v1: 2023-09-26, v2: 2025-04-28), and the journal classification cs.CL. The paper includes abstract, subjects, citations, and submission history information.",
+          "4. Code examples if any": "NA",
+          "5. Use cases": "Use cases include evaluating RAG systems without ground truth, improving LLM performance through retrieval databases, and accelerating RAG architecture evaluation cycles."
+        }
+      }
+    ]
+  },
+  "Qwen3 1.7B - Baseline (Parallel 3x)": {
+    "model": "qwen3:1.7b",
+    "thinking": false,
+    "parallel": true,
+    "total_time": 147.38924193382263,
+    "avg_time": 29.477848386764528,
+    "successful": 5,
+    "total_words": 665,
+    "results": [
+      {
+        "url": "https://langfuse.com/guides/cookbook/evaluation_of_rag_with_ragas",
+        "test": "Qwen3 1.7B - Baseline (Parallel 3x)",
+        "success": true,
+        "time": 63.22796392440796,
+        "words": 91,
+        "data": {
+          "answer": "The page is helpful and provides a comprehensive guide on evaluating models using Langfuse with LangChain. Key sections include: 1. **Platform**: Langfuse is a cloud-based platform for model evaluation. 2. **Integrations**: Supports LangChain for model evaluation. 3. **Resources**: Includes example code for creating traces, scoring, and using datasets. 4. **About**: Explains the purpose of the guide. 5. **Legal**: Mentions compliance with AI regulations. The guide walks through steps like creating traces, scoring models, and using datasets for evaluation. It is well-structured and covers essential aspects of model evaluation with Langfuse."
+        }
+      },
+      {
+        "url": "https://github.com/vibrantlabsai/ragas",
+        "test": "Qwen3 1.7B - Baseline (Parallel 3x)",
+        "success": true,
+        "time": 85.13443398475647,
+        "words": 221,
+        "data": {
+          "1. Main topic and description": "Supercharge Your LLM Application Evaluations 🚀\nRagas is your ultimate toolkit for evaluating and optimizing Large Language Model (LLM) applications. Say goodbye to time-consuming, subjective assessments and hello to data-driven, efficient evaluation workflows. Don't have a test dataset ready? We also do production-aligned test set generation.",
+          "2. Key features and concepts": [
+            "Objective Metrics: Evaluate your LLM applications with precision using both LLM-based and traditional metrics.",
+            "Test Data Generation: Automatically create comprehensive test datasets covering a wide range of scenarios.",
+            "Seamless Integrations: Works flawlessly with popular LLM frameworks like LangChain and major observability tools.",
+            "Build feedback loops: Leverage production data to continually improve your LLM applications."
+          ],
+          "3. Technical details": [
+            "Installation: Pypi (pip install ragas) or from source (pip install git+https://github.com/vibrantlabsai/ragas)",
+            "Quickstart: Clone a complete example project with `ragas quickstart` command",
+            "Metrics: Pre-built metrics for common evaluation tasks like Aspect Critique",
+            "LLM Setup: Use `llm_factory` to create LLM instances with OpenAI API"
+          ],
+          "4. Code examples if any": "Sample code for DiscreteMetric usage:\nasync def main():\n    client = AsyncOpenAI()\n    llm = llm_factory(\"gpt-4o\", client=client)\n    metric = DiscreteMetric(...)\n    score = await metric.ascore(llm=llm, response=\"The summary of the text is...\")\n    print(f\"Score: {score.value}\")\n    print(f\"Reason: {score.reason}\")",
+          "5. Use cases": [
+            "Evaluate LLM performance for production applications",
+            "Generate test data for LLM training and validation",
+            "Integrate with existing workflows for model evaluation",
+            "Monitor and improve LLM performance over time"
+          ]
+        }
+      },
+      {
+        "url": "https://docs.ragas.io/en/latest/getstarted/evals/",
+        "test": "Qwen3 1.7B - Baseline (Parallel 3x)",
+        "success": true,
+        "time": 90.82156419754028,
+        "words": 79,
+        "data": {
+          "main_topic": "Evaluate a simple LLM application using the Ragas framework",
+          "description": "A guide to illustrate a workflow for testing and evaluating an LLM with Ragas, assuming minimal knowledge.",
+          "key_features": [
+            "Get Started",
+            "Core Concepts",
+            "How-to Guides",
+            "References",
+            "Community"
+          ],
+          "concepts": [
+            "Experimentation",
+            "Datasets",
+            "Metrics",
+            "Aspect Critique"
+          ],
+          "technical_details": {
+            "llm_providers": [
+              "OpenAI",
+              "Anthropic",
+              "Google",
+              "Ollama"
+            ],
+            "metrics": [
+              "DiscreteMetric",
+              "Aspect Critique"
+            ],
+            "dataset_loading": "Pre-built metrics and dataset loading process"
+          },
+          "additional_info": {
+            "example_metrics": "DiscreteMetric and Aspect Critique are used in the example",
+            "dataset_creation": "Dataset creation and saving process is illustrated"
+          }
+        }
+      },
+      {
+        "url": "https://docs.ragas.io/en/stable/getstarted/rag_eval/",
+        "test": "Qwen3 1.7B - Baseline (Parallel 3x)",
+        "success": true,
+        "time": 73.50118923187256,
+        "words": 150,
+        "data": {
+          "Main topic and description": "Evaluate a simple RAG system using the ragas library. The guide explains how to build and evaluate a RAG system for AI applications, focusing on metrics like Context Precision, Context Recall, and Faithfulness.",
+          "Key features and concepts": [
+            "RAG system evaluation",
+            "Metrics: Context Precision, Context Recall, Context Entities Recall, Noise Sensitivity, Response Relevancy, Faithfulness",
+            "Language model integration (e.g., LangChain with OpenAI embeddings)",
+            "Evaluation metrics: LLM Context Recall, Faithfulness, Factual Correctness",
+            "Integration with different models and frameworks"
+          ],
+          "Technical details": {
+            "Libraries used": "langchain_openai, OpenAIEmbeddings",
+            "Evaluation process": "Using metrics like LLM Context Recall, Faithfulness, Factual Correctness",
+            "Code example": "Python code for RAG system with load_documents, generate_answer, and evaluation"
+          },
+          "Code examples": "The provided Python code demonstrates building a RAG system, loading documents, and generating answers with evaluation metrics.",
+          "Use cases": [
+            "Evaluating RAG systems for AI applications",
+            "Improving AI applications using evals (evaluation loops)",
+            "Integrating RAG systems with different models and frameworks"
+          ]
+        }
+      },
+      {
+        "url": "https://arxiv.org/abs/2309.15217",
+        "test": "Qwen3 1.7B - Baseline (Parallel 3x)",
+        "success": true,
+        "time": 62.245551109313965,
+        "words": 124,
+        "data": {
+          "1. Main topic and description": "Ragas: Automated Evaluation of Retrieval Augmented Generation (RAG) frameworks for reference-free evaluation of RAG pipelines. This framework enables LLMs to access knowledge from textual databases, reducing hallucinations.",
+          "2. Key features and concepts": "Key features include reference-free evaluation, integration of retrieval and LLM modules, and reduction of hallucinations. Concepts involve retrieval augmentation, LLMs, and evaluation metrics for RAG architectures.",
+          "3. Technical details": "Technical details include the arXiv identifier arXiv:2309.15217, submission dates (v1: 2023-09-26, v2: 2025-04-28), and the journal classification cs.CL. The paper includes abstract, subjects, citations, and submission history information.",
+          "4. Code examples if any": "NA",
+          "5. Use cases": "Use cases include evaluating RAG systems without ground truth, improving LLM performance through retrieval databases, and accelerating RAG architecture evaluation cycles."
+        }
+      }
+    ]
+  }
+}

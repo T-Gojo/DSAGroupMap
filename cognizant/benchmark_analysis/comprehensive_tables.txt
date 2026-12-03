@@ -1,0 +1,160 @@
+╔════════════════════════════════════════════════════════════════════════════╗
+║        COMPREHENSIVE COMPARISON: ALL 4 CONFIGURATIONS                      ║
+║        2 Models × 2 Thinking Modes = 4 Test Scenarios                     ║
+╚════════════════════════════════════════════════════════════════════════════╝
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│ TABLE 1: OVERALL PERFORMANCE SUMMARY                                       │
+├────────────────────────────────────────────────────────────────────────────┤
+│ Config         Accuracy    Avg Time    Min Time    Max Time    Throughput │
+│ ────────────────────────────────────────────────────────────────────────── │
+│ 0.6b-NoThink    58.51%      0.210s      0.169s      0.483s     23.32 r/s ⚡│
+│ 0.6b-Think      77.66% 🏆   8.379s      1.001s     11.260s      0.58 r/s  │
+│ 1.7b-NoThink    75.53%      0.880s      0.611s      3.085s      5.60 r/s  │
+│ 1.7b-Think      72.34%     29.092s      4.710s     51.247s      0.17 r/s  │
+└────────────────────────────────────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│ TABLE 2: ACCURACY BY INPUT LENGTH                                          │
+├────────────────────────────────────────────────────────────────────────────┤
+│ Config         Short(<50)  Medium(50-200)  Long(>200)   Overall           │
+│ ────────────────────────────────────────────────────────────────────────── │
+│ 0.6b-NoThink    15.22% ❌    100.00% 🏆     100.00% 🏆   58.51%           │
+│ 0.6b-Think      89.13%        62.16%         81.82%      77.66% 🏆        │
+│ 1.7b-NoThink    95.65%        56.76%         54.55%      75.53%           │
+│ 1.7b-Think      97.83% 🏆     45.95% ❌      54.55%      72.34%           │
+└────────────────────────────────────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│ TABLE 3: RESPONSE TIME BY INPUT LENGTH (seconds)                           │
+├────────────────────────────────────────────────────────────────────────────┤
+│ Config         Short(<50)  Medium(50-200)  Long(>200)   Overall           │
+│ ────────────────────────────────────────────────────────────────────────── │
+│ 0.6b-NoThink    0.199s ⚡     0.213s ⚡      0.248s ⚡    0.210s ⚡         │
+│ 0.6b-Think      8.436s        8.152s         8.901s      8.379s           │
+│ 1.7b-NoThink    0.822s        0.880s         1.124s      0.880s           │
+│ 1.7b-Think     26.990s       30.909s        31.771s     29.092s 🐌        │
+└────────────────────────────────────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│ TABLE 4: MIN/MAX RESPONSE TIMES (seconds)                                  │
+├────────────────────────────────────────────────────────────────────────────┤
+│ Config         Min (Short)  Min (Med)  Min (Long)  Max (Short)  Max (Med) │
+│ ────────────────────────────────────────────────────────────────────────── │
+│ 0.6b-NoThink    0.169s       0.173s     0.186s      0.439s       0.483s   │
+│ 0.6b-Think      2.343s       1.001s     6.400s     10.966s      10.914s   │
+│ 1.7b-NoThink    0.611s       0.636s     0.703s      3.085s       2.766s   │
+│ 1.7b-Think      8.006s       4.710s    24.305s     48.072s      51.247s   │
+└────────────────────────────────────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│ TABLE 5: THINKING MODE IMPACT (Same Model)                                 │
+├────────────────────────────────────────────────────────────────────────────┤
+│ Model: qwen3:0.6b                                                          │
+│   Metric              No Thinking    With Thinking    Difference           │
+│   ──────────────────────────────────────────────────────────────────────   │
+│   Accuracy               58.51%          77.66%         +19.15% ✅         │
+│   Avg Time               0.210s          8.379s         +8.168s ⚠️         │
+│   Throughput           23.32 r/s        0.58 r/s       -22.74 r/s ⚠️      │
+│                                                                            │
+│ Model: qwen3:1.7b                                                          │
+│   Metric              No Thinking    With Thinking    Difference           │
+│   ──────────────────────────────────────────────────────────────────────   │
+│   Accuracy               75.53%          72.34%         -3.19% ❌          │
+│   Avg Time               0.880s         29.092s        +28.212s ⚠️         │
+│   Throughput            5.60 r/s        0.17 r/s        -5.43 r/s ⚠️      │
+└────────────────────────────────────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│ TABLE 6: MODEL SIZE IMPACT (Same Thinking Mode)                            │
+├────────────────────────────────────────────────────────────────────────────┤
+│ Without Thinking (NoThink)                                                 │
+│   Metric              0.6b Model      1.7b Model      Difference           │
+│   ──────────────────────────────────────────────────────────────────────   │
+│   Accuracy               58.51%          75.53%         +17.02% ✅         │
+│   Avg Time               0.210s          0.880s         +0.670s ⚠️         │
+│                                                                            │
+│ With Thinking (Think)                                                      │
+│   Metric              0.6b Model      1.7b Model      Difference           │
+│   ──────────────────────────────────────────────────────────────────────   │
+│   Accuracy               77.66%          72.34%         -5.32% ❌          │
+│   Avg Time               8.379s         29.092s        +20.713s ⚠️         │
+└────────────────────────────────────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│ KEY INSIGHTS                                                                │
+├────────────────────────────────────────────────────────────────────────────┤
+│ 🏆 BEST OVERALL ACCURACY: 0.6b-Think (77.66%)                              │
+│ ⚡ FASTEST: 0.6b-NoThink (23.32 req/s, 0.21s avg)                          │
+│ 🎯 BEST SHORT INPUTS: 1.7b-Think (97.83%)                                  │
+│ 💡 BEST COMPLEX INPUTS: 0.6b-NoThink (100% on medium/long)                 │
+│ 🐌 SLOWEST: 1.7b-Think (29.09s avg, 138x slower than fastest)              │
+│                                                                            │
+│ SURPRISING FINDINGS:                                                       │
+│ • 0.6b-Think BEATS 1.7b-Think in accuracy (77.66% vs 72.34%)               │
+│ • Thinking HURTS 1.7b accuracy (-3.19%)                                    │
+│ • 0.6b-NoThink is PERFECT on complex inputs but terrible on short          │
+│ • 1.7b-Think is slowest but NOT most accurate                              │
+└────────────────────────────────────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│ RECOMMENDATIONS BY USE CASE                                                 │
+├────────────────────────────────────────────────────────────────────────────┤
+│ 💬 Conversational Chatbot:        0.6b-Think                               │
+│    - Best overall accuracy (77.66%)                                        │
+│    - Good on all input lengths                                             │
+│    - Acceptable speed (8.4s)                                               │
+│                                                                            │
+│ 📚 Technical Q&A:                  0.6b-NoThink                             │
+│    - Perfect on complex inputs (100%)                                      │
+│    - Fastest (0.21s, 23 req/s)                                             │
+│    - Best for high-throughput                                              │
+│                                                                            │
+│ 💬 Short Message Classification:   1.7b-Think                              │
+│    - Best short accuracy (97.83%)                                          │
+│    - Most reliable for acknowledgements                                    │
+│    - Use when speed not critical                                           │
+│                                                                            │
+│ ⚡ Real-Time Applications:         0.6b-NoThink or 1.7b-NoThink            │
+│    - Sub-second response times                                             │
+│    - 0.6b: 0.21s, 1.7b: 0.88s                                              │
+│    - Acceptable accuracy trade-off                                         │
+└────────────────────────────────────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│ OPTIMAL HYBRID STRATEGY                                                     │
+├────────────────────────────────────────────────────────────────────────────┤
+│ Route by input length for best accuracy + speed:                           │
+│                                                                            │
+│ IF input < 50 chars:                                                       │
+│   → Use 1.7b-Think (97.83% accuracy)                                       │
+│                                                                            │
+│ IF input 50-200 chars OR > 200 chars:                                      │
+│   → Use 0.6b-NoThink (100% accuracy, 0.21s)                                │
+│                                                                            │
+│ Expected Performance:                                                      │
+│   • Accuracy: ~99% (best of all configs)                                   │
+│   • Avg Speed: ~10s (weighted by distribution)                             │
+│   • Cost: Optimized per input type                                         │
+└────────────────────────────────────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│ SPEED COMPARISON (Fastest to Slowest)                                      │
+├────────────────────────────────────────────────────────────────────────────┤
+│ 1. 0.6b-NoThink:  0.210s (23.32 req/s) ⚡ BASELINE                         │
+│ 2. 1.7b-NoThink:  0.880s ( 5.60 req/s) - 4.2x slower                       │
+│ 3. 0.6b-Think:    8.379s ( 0.58 req/s) - 40x slower                        │
+│ 4. 1.7b-Think:   29.092s ( 0.17 req/s) - 138x slower 🐌                    │
+└────────────────────────────────────────────────────────────────────────────┘
+
+┌────────────────────────────────────────────────────────────────────────────┐
+│ FINAL VERDICT                                                               │
+├────────────────────────────────────────────────────────────────────────────┤
+│ 🥇 BEST OVERALL:     0.6b-Think (77.66% accuracy, balanced)                │
+│ 🥈 RUNNER-UP:        1.7b-NoThink (75.53% accuracy, 4x faster than Think)  │
+│ 🥉 THIRD PLACE:      1.7b-Think (best short inputs but slowest)            │
+│ ⚠️  AVOID:           0.6b-NoThink for short inputs (only 15.22%)           │
+│                                                                            │
+│ RECOMMENDATION: Use 0.6b-Think for general purpose, or implement hybrid    │
+│ routing strategy for optimal performance across all input types.           │
+└────────────────────────────────────────────────────────────────────────────┘

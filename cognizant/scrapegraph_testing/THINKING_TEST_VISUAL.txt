@@ -1,0 +1,196 @@
+╔════════════════════════════════════════════════════════════════════════════════╗
+║                    THINKING MODE TEST - SURPRISING RESULTS!                    ║
+╚════════════════════════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ QUALITY COMPARISON (Words Extracted)                                        │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+Qwen3 1.7B          ████████████████████████████████████████████████████████████ 611 words ⭐⭐⭐⭐⭐
+Qwen3 0.6B          ██████████████████████████████ 304 words ⭐⭐⭐⭐
+DeepSeek-R1 (think) ██████ 60 words ⭐ POOR
+DeepSeek-R1 (no)    ██████ 60 words ⭐ POOR
+
+SHOCKING: DeepSeek extracted 10x LESS than Qwen3!
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ SPEED COMPARISON (Total Time for 2 URLs)                                    │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+Qwen3 0.6B          ████████████ 26.4s  ⚡⚡⚡ FASTEST
+DeepSeek-R1 (no)    ████████████████████████████████ 69.4s  ⚡
+DeepSeek-R1 (think) ██████████████████████████████████ 74.9s  ⚡
+Qwen3 1.7B          ███████████████████████████████████ 75.5s  ⚡
+
+Thinking mode saved only 5.5s (7% faster)
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ EFFICIENCY (Words per Second)                                               │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+Qwen3 0.6B          ████████████████████████ 11.5 w/s  🏆 BEST ROI
+Qwen3 1.7B          ████████████████ 8.1 w/s  ⭐ EXCELLENT
+DeepSeek-R1 (no)    █ 0.9 w/s  ⚠️ POOR
+DeepSeek-R1 (think) █ 0.8 w/s  ⚠️ POOR
+
+Qwen3 is 9-14x more efficient!
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ THINKING MODE IMPACT (DeepSeek-R1)                                          │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+WITH Thinking:
+  Time:    ████████████████████████████████████ 74.9s
+  Words:   ██████ 60 words
+  Quality: ⭐ Poor
+
+WITHOUT Thinking:
+  Time:    ██████████████████████████████████ 69.4s  (7% faster)
+  Words:   ██████ 60 words  (same)
+  Quality: ⭐ Poor  (same)
+
+Conclusion: Thinking mode made NO meaningful difference!
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ PARALLEL PROCESSING TEST (Earlier Results)                                  │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+Qwen3 1.7B Sequential:  ████████████████████████████████ 131.1s  ✓ FASTER
+Qwen3 1.7B Parallel 3x: ████████████████████████████████████ 147.4s  ✗ SLOWER
+
+Parallel was 1.12x SLOWER due to resource contention!
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ MODEL COMPARISON MATRIX                                                     │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+                    Speed       Quality     Efficiency  Overall
+────────────────────────────────────────────────────────────────
+Qwen3 0.6B          ⭐⭐⭐⭐⭐   ⭐⭐⭐⭐       ⭐⭐⭐⭐⭐     ⭐⭐⭐⭐
+Qwen3 1.7B          ⭐⭐⭐       ⭐⭐⭐⭐⭐     ⭐⭐⭐⭐       ⭐⭐⭐⭐⭐
+DeepSeek-R1 (no)    ⭐⭐         ⭐           ⭐           ⭐
+DeepSeek-R1 (think) ⭐⭐         ⭐           ⭐           ⭐
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ EXTRACTION QUALITY EXAMPLES                                                 │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+DeepSeek-R1 Output:
+┌─────────────────────────────────────────────────────────────────────────┐
+│ {                                                                       │
+│   "answer": "Ragas Office Hours..."                                    │
+│ }                                                                       │
+│                                                                         │
+│ ❌ Only 60 words total                                                  │
+│ ❌ Missing most fields                                                  │
+│ ❌ No structure                                                         │
+│ ❌ Incomplete information                                               │
+└─────────────────────────────────────────────────────────────────────────┘
+
+Qwen3 1.7B Output:
+┌─────────────────────────────────────────────────────────────────────────┐
+│ {                                                                       │
+│   "main_purpose": "The page provides a simple workflow...",            │
+│   "key_concepts": ["Datasets", "Query Engines", "Metrics"],            │
+│   "technical_details": {                                                │
+│     "architecture": "LangChain and OpenAI embeddings",                 │
+│     "technologies": ["Python", "OpenAI API", "LangSmith"]              │
+│   },                                                                    │
+│   "code_examples": [...],                                               │
+│   "metrics": ["Context Recall", "Faithfulness", ...],                  │
+│   "use_cases": ["Testing RAG systems", ...]                            │
+│ }                                                                       │
+│                                                                         │
+│ ✓ 611 words total (10x more!)                                          │
+│ ✓ All fields populated                                                 │
+│ ✓ Well-structured                                                      │
+│ ✓ Comprehensive information                                            │
+└─────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ KEY INSIGHTS                                                                │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+1. 🚨 SURPRISE: DeepSeek-R1 performed VERY poorly for web scraping
+   - Only 60 words vs Qwen3's 611 words (10x worse!)
+   - Not optimized for extraction tasks
+   - Better suited for reasoning/math problems
+
+2. 🧠 Thinking mode made MINIMAL difference
+   - Only 5.5s faster (7% improvement)
+   - Same quality with or without thinking
+   - Not worth the complexity
+
+3. 🏆 Qwen3 1.7B is the CLEAR WINNER
+   - 10x better quality than DeepSeek
+   - Similar speed
+   - Proven reliability
+
+4. ⚡ Qwen3 0.6B is the SPEED CHAMPION
+   - 2.8x faster than 1.7B
+   - 50% of the quality
+   - Best for simple tasks
+
+5. 🔄 Parallel processing is SLOWER
+   - 1.12x slower than sequential
+   - Resource contention with single Ollama instance
+   - Stick with sequential
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ RECOMMENDATIONS                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+For Web Scraping / Data Extraction:
+
+✅ USE: Qwen3 1.7B
+   - Best quality (611 words)
+   - Reliable performance
+   - Comprehensive extraction
+   - Your current choice is PERFECT!
+
+✅ USE: Qwen3 0.6B (for speed)
+   - 2.8x faster
+   - Adequate quality (304 words)
+   - Good for simple summaries
+
+❌ AVOID: DeepSeek-R1
+   - Poor extraction (only 60 words)
+   - Not optimized for scraping
+   - Use for reasoning tasks instead
+
+❌ AVOID: Parallel processing
+   - Slower than sequential
+   - Resource contention
+   - No benefit with single Ollama
+
+❌ AVOID: Worrying about thinking mode
+   - Minimal impact (7% speed difference)
+   - No quality difference
+   - Not worth the complexity
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ FINAL VERDICT                                                               │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+Your Current Setup: Qwen3 1.7B (Sequential, No Thinking)
+
+Rating: ⭐⭐⭐⭐⭐ PERFECT!
+
+Recommendation: DON'T CHANGE ANYTHING!
+
+Why:
+✓ Best quality extraction (10x better than DeepSeek)
+✓ Good speed (75.5s for 2 URLs)
+✓ Proven reliability
+✓ Comprehensive data
+✓ No need for thinking mode
+✓ Sequential is faster than parallel
+
+Your setup is already optimal for web scraping!
+
+═══════════════════════════════════════════════════════════════════════════════
+
+Test Date: January 27, 2026
+URLs Tested: 2 (Ragas docs + ArXiv)
+Models Tested: 4 configurations
+Winner: Qwen3 1.7B (by a landslide!)

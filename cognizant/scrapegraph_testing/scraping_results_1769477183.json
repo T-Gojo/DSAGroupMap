@@ -1,0 +1,137 @@
+{
+  "ollama/qwen3:4b-instruct": {
+    "success": true,
+    "execution_time": 44.52830696105957,
+    "data": {
+      "error": "The provided input appears to be a long block of HTML-like content (likely from a website or documentation) rather than a structured JSON or API request. This content includes sections such as feature comparisons, testimonials, team bios, pricing, and technical details about ScrapeGraphAI \u2014 a web scraping tool powered by Large Language Models (LLMs)."
+    },
+    "exec_info": [
+      {
+        "node_name": "Fetch",
+        "total_tokens": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "successful_requests": 0,
+        "total_cost_USD": 0.0,
+        "exec_time": 1.923900842666626
+      },
+      {
+        "node_name": "Parse",
+        "total_tokens": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "successful_requests": 0,
+        "total_cost_USD": 0.0,
+        "exec_time": 0.03573322296142578
+      },
+      {
+        "node_name": "GenerateAnswer",
+        "total_tokens": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "successful_requests": 0,
+        "total_cost_USD": 0.0,
+        "exec_time": 42.56474590301514
+      },
+      {
+        "node_name": "TOTAL RESULT",
+        "total_tokens": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "successful_requests": 0,
+        "total_cost_USD": 0.0,
+        "exec_time": 44.52437996864319
+      }
+    ]
+  },
+  "ollama/qwen3:1.7b": {
+    "success": true,
+    "execution_time": 38.46053767204285,
+    "data": {
+      "summary": "ScrapeGraphAI is an AI-powered web scraping tool designed to streamline data extraction from websites. It combines code and user prompts to automate tasks like parsing HTML, managing proxies, and rendering JavaScript. Key features include AI-driven extraction, automatic proxy management, JavaScript rendering, and built-in rate limiting. The tool supports multiple AI models (ChatGPT, Claude, Gemini) and offers enterprise-level support. It distinguishes itself by integrating advanced AI capabilities with user-friendly workflows, making it efficient for both individual and enterprise use cases. Testimonials highlight its effectiveness in handling complex scraping tasks, and the tool emphasizes ease of use and scalability. Users can access it through its website, with a focus on performance and reliability."
+    },
+    "exec_info": [
+      {
+        "node_name": "Fetch",
+        "total_tokens": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "successful_requests": 0,
+        "total_cost_USD": 0.0,
+        "exec_time": 6.306121826171875
+      },
+      {
+        "node_name": "Parse",
+        "total_tokens": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "successful_requests": 0,
+        "total_cost_USD": 0.0,
+        "exec_time": 0.06508088111877441
+      },
+      {
+        "node_name": "GenerateAnswer",
+        "total_tokens": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "successful_requests": 0,
+        "total_cost_USD": 0.0,
+        "exec_time": 32.002711057662964
+      },
+      {
+        "node_name": "TOTAL RESULT",
+        "total_tokens": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "successful_requests": 0,
+        "total_cost_USD": 0.0,
+        "exec_time": 38.37391376495361
+      }
+    ]
+  },
+  "ollama/qwen3:0.6b": {
+    "success": true,
+    "execution_time": 14.128970861434937,
+    "data": {
+      "analysis": "ScrapeGraphAI is a comprehensive AI-powered web scraping tool that offers several key features and benefits. Here's a structured analysis of its core functionalities and advantages:"
+    },
+    "exec_info": [
+      {
+        "node_name": "Fetch",
+        "total_tokens": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "successful_requests": 0,
+        "total_cost_USD": 0.0,
+        "exec_time": 2.306295871734619
+      },
+      {
+        "node_name": "Parse",
+        "total_tokens": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "successful_requests": 0,
+        "total_cost_USD": 0.0,
+        "exec_time": 0.04054403305053711
+      },
+      {
+        "node_name": "GenerateAnswer",
+        "total_tokens": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "successful_requests": 0,
+        "total_cost_USD": 0.0,
+        "exec_time": 11.774181842803955
+      },
+      {
+        "node_name": "TOTAL RESULT",
+        "total_tokens": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "successful_requests": 0,
+        "total_cost_USD": 0.0,
+        "exec_time": 14.121021747589111
+      }
+    ]
+  }
+}

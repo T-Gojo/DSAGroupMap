@@ -1,0 +1,30 @@
+
+files (docx) -> cloud storage (GCS) ->
+
+
+cloud function -
+ 1. (content of files)-> api call for summerization
+ 2. (summerization) -> next api call {
+    jsonoutputparser
+} -> .json -> cloud storage
+
+
+cloud run (frontend service)
+cloud run (backend service)
+
+ - api/ auth - > jwt token
+ - api/ get_list_files
+
+User Question
+      ↓
+API Server
+      ↓
+Embedding Model
+      ↓
+Vector Database (Similarity Search)
+      ↓
+Top-K Relevant Chunks
+      ↓
+LLM (with retrieved context)
+      ↓
+Final Answer

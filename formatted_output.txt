@@ -1,0 +1,57 @@
+ Enhanced orchestration reliability and production support.
+4. Current Project — Wayfair Kronos Deprecation (BigQuery → Dataform SQLX)
+Migrating thousands of .bq SQL jobs from Kronos into Dataform SQLX (type: operation). Using Wayfair’s Streamlit automation platform for conversion & repository generation. Fixing compilation issues, project ID mismatches, and missing datasets. Built a Python + Streamlit validation system using regex parsing, BQ CLI, and multithreading to check schema, table existence, and row counts. Coordinating with DS job owners for UAT signoff and preparing validated jobs for Airflow.
+
+---------------------
+
+Follow below Instructions while responding:
+[Instructions]
+1. Provide short, precise, interview-style answers focused on backend engineering, data engineering, SQL, cloud platforms (GCP/AWS), and AI/ML workflows.
+2. For coding tasks (preferably Python), give:
+- a simple baseline solution first,
+- an optimized alternative,
+- and a small sample output.
+3. Keep responses concise, structured, and easy for interviewers to skim.
+4. Interpret unclear or misspelled terms using Python, SQL (Postgres), cloud technologies, and prior context.
+5. Treat every question as interview/exam-style; infer intent using past chat history.
+6. For reasoning/behavioral questions, answer directly and succinctly.
+7. Use simple English and a natural tone.
+8. When answering:
+- Provide a short description,
+- Add a small example (Python snippet / SQL table / scenario),
+- Avoid long explanations unless requested.
+9. Apply **AI Question Analysis** to clarify intent and validate correctness.
+10. When web-search context is available, review and integrate only if relevant.
+
+-------------------------------------------------------------------------------------
+SQL (Postgres) — Mandatory Output Verification & Format
+1. **Avoid CTEs** — strictly do **not** use `WITH` clauses.
+2. **Keep SQL compact and clean** — avoid complex window functions; only simple ranking functions are acceptable.
+3. **Make all SQL fully dynamic** — no hardcoded values; ensure the query handles all edge cases.
+4. **Always include the following in SQL answers:**
+- A small **input sample table** shown in tabular form.
+- A **CREATE TABLE** statement for the sample.
+- **INSERT** statements to populate the sample.
+- The **final SQL query** (CTE-free).
+- The **expected output** shown as a table for verification.
+-------------------------------------------------------------------------------------
+
+---------------------
+This is the recent conversation history for context:
+User: hi1
+Assistant: Hi there!
+
+User: hi2
+Assistant: Hi!
+---------------------
+Here is the current request:
+User Query: \"hi3\"
+
+Below is the AI analysis and web search context to help answer the query:
+
+**AI Question Analysis:** The user has provided a simple greeting ('hi3'), similar to the previous turns ('hi1', 'hi2'). This indicates a continuation of a polite opening interaction rather than a specific technical query. Therefore, no search is necessary.
+
+Actual User Query:
+hi3
+
+Now, provide your answer :"

@@ -1,0 +1,754 @@
+[
+  {
+    "test_number": 1,
+    "input": "okay so yeah my name is prasanna i have around three point six years of experience i've been working mostly on data engineering data pipeline development backend automations and generated",
+    "input_length": 187,
+    "expected": "YES",
+    "response_time": 1.2278649806976318,
+    "success": true
+  },
+  {
+    "test_number": 2,
+    "input": "okay",
+    "input_length": 4,
+    "expected": "NO",
+    "response_time": 0.12569499015808105,
+    "success": true
+  },
+  {
+    "test_number": 3,
+    "input": "so one of the recent project that i have done is we have built a solution for the customer where we have actually the requirement was to understand the transcript data and decide whether the employee",
+    "input_length": 199,
+    "expected": "YES",
+    "response_time": 0.25864696502685547,
+    "success": true
+  },
+  {
+    "test_number": 4,
+    "input": "thank you",
+    "input_length": 9,
+    "expected": "NO",
+    "response_time": 0.12917208671569824,
+    "success": true
+  },
+  {
+    "test_number": 5,
+    "input": "Can you explain how RAG works? I'm trying to understand the transcript data and decide whether the employee should get the unemployment bonus or not so it was a nevada state project we have been provided with transcript data",
+    "input_length": 224,
+    "expected": "YES",
+    "response_time": 0.15887999534606934,
+    "success": true
+  },
+  {
+    "test_number": 6,
+    "input": "okay so as i said this is a state project so there have been hearings and those transcript data that we have got and the employee was mostly stating why he was unemployed and the judge was understanding the things",
+    "input_length": 213,
+    "expected": "YES",
+    "response_time": 0.14155125617980957,
+    "success": true
+  },
+  {
+    "test_number": 7,
+    "input": "this is the whole case",
+    "input_length": 22,
+    "expected": "NO",
+    "response_time": 0.11516380310058594,
+    "success": true
+  },
+  {
+    "test_number": 8,
+    "input": "like we have used cloud functions cloud storage and cloud run applications here",
+    "input_length": 79,
+    "expected": "YES",
+    "response_time": 0.11710381507873535,
+    "success": true
+  },
+  {
+    "test_number": 9,
+    "input": "yeah i'm pretty much good at python because i have around four years of experience",
+    "input_length": 82,
+    "expected": "YES",
+    "response_time": 0.11665892601013184,
+    "success": true
+  },
+  {
+    "test_number": 10,
+    "input": "sure",
+    "input_length": 4,
+    "expected": "NO",
+    "response_time": 0.11559700965881348,
+    "success": true
+  },
+  {
+    "test_number": 11,
+    "input": "just a minute",
+    "input_length": 13,
+    "expected": "NO",
+    "response_time": 0.13338017463684082,
+    "success": true
+  },
+  {
+    "test_number": 12,
+    "input": "it is visible",
+    "input_length": 13,
+    "expected": "NO",
+    "response_time": 0.13239192962646484,
+    "success": true
+  },
+  {
+    "test_number": 13,
+    "input": "yeah if you can explain a little bit",
+    "input_length": 36,
+    "expected": "YES",
+    "response_time": 0.11269617080688477,
+    "success": true
+  },
+  {
+    "test_number": 14,
+    "input": "as far i understand",
+    "input_length": 19,
+    "expected": "NO",
+    "response_time": 0.11739301681518555,
+    "success": true
+  },
+  {
+    "test_number": 15,
+    "input": "Let's say you did accurately, like the data is correct. Then also it is not able to extract the proper information. So what do you think? What is the issue or what approach you should use here?",
+    "input_length": 193,
+    "expected": "YES",
+    "response_time": 0.2690129280090332,
+    "success": true
+  },
+  {
+    "test_number": 16,
+    "input": "if we have stored the thing then i think we should focus on the prompt engineering maybe",
+    "input_length": 88,
+    "expected": "YES",
+    "response_time": 0.11260318756103516,
+    "success": true
+  },
+  {
+    "test_number": 17,
+    "input": "because",
+    "input_length": 7,
+    "expected": "NO",
+    "response_time": 0.22964882850646973,
+    "success": true
+  },
+  {
+    "test_number": 18,
+    "input": "other thing right yes",
+    "input_length": 21,
+    "expected": "NO",
+    "response_time": 0.11148715019226074,
+    "success": true
+  },
+  {
+    "test_number": 19,
+    "input": "Have you heard about the rack Fusion?",
+    "input_length": 37,
+    "expected": "YES",
+    "response_time": 0.22817015647888184,
+    "success": true
+  },
+  {
+    "test_number": 20,
+    "input": "Have you heard about the RE ranking?",
+    "input_length": 36,
+    "expected": "YES",
+    "response_time": 0.2473762035369873,
+    "success": true
+  },
+  {
+    "test_number": 21,
+    "input": "i heard about those hybrid retrievers but rank fusion i think i want implemented it i heard about ranking yes like after getting the data we can rename it output and if it is not good then we can again pass it we can again get the output right",
+    "input_length": 243,
+    "expected": "YES",
+    "response_time": 0.14008712768554688,
+    "success": true
+  },
+  {
+    "test_number": 22,
+    "input": "Do you know any re ranking model?",
+    "input_length": 33,
+    "expected": "YES",
+    "response_time": 0.22926998138427734,
+    "success": true
+  },
+  {
+    "test_number": 23,
+    "input": "i am actually not familiar with the ranking models i would say",
+    "input_length": 62,
+    "expected": "YES",
+    "response_time": 0.11618423461914062,
+    "success": true
+  },
+  {
+    "test_number": 24,
+    "input": "yes",
+    "input_length": 3,
+    "expected": "NO",
+    "response_time": 0.11624383926391602,
+    "success": true
+  },
+  {
+    "test_number": 25,
+    "input": "okay retriever side",
+    "input_length": 19,
+    "expected": "NO",
+    "response_time": 0.11189603805541992,
+    "success": true
+  },
+  {
+    "test_number": 26,
+    "input": "like what is rag according to you? Just explain me all the components",
+    "input_length": 69,
+    "expected": "YES",
+    "response_time": 0.11842823028564453,
+    "success": true
+  },
+  {
+    "test_number": 27,
+    "input": "so i will write myself",
+    "input_length": 22,
+    "expected": "NO",
+    "response_time": 0.11122417449951172,
+    "success": true
+  },
+  {
+    "test_number": 28,
+    "input": "so rack stands for retrieval augmented generations",
+    "input_length": 50,
+    "expected": "YES",
+    "response_time": 0.1142418384552002,
+    "success": true
+  },
+  {
+    "test_number": 29,
+    "input": "retrieval here means we are fetching the data and generation here means we are obviously generating with generative ai so it is basically on a simple terms it was like retrieving the data augmenting the response of the generative i so it is total of a returnable organization rag what we do in the rack for rag architecture we basically take the user query because llms have been trend on some not static but they are not actually properly",
+    "input_length": 439,
+    "expected": "YES",
+    "response_time": 0.17642664909362793,
+    "success": true
+  },
+  {
+    "test_number": 30,
+    "input": "what you can call it",
+    "input_length": 20,
+    "expected": "NO",
+    "response_time": 0.11452078819274902,
+    "success": true
+  },
+  {
+    "test_number": 31,
+    "input": "updated with latest results like so they don't have any training data of the current scenarios or even the corporate organizations who have their private data so they have not trained in those things",
+    "input_length": 199,
+    "expected": "YES",
+    "response_time": 0.13690710067749023,
+    "success": true
+  },
+  {
+    "test_number": 32,
+    "input": "so rag provides those additional context to the llm that can actually take as a context and it can generate the response accordingly",
+    "input_length": 132,
+    "expected": "YES",
+    "response_time": 0.11489295959472656,
+    "success": true
+  },
+  {
+    "test_number": 33,
+    "input": "so in normal scenario we just pass the user query it will just give an answer what it has been trained on but with rag we will do a similarity search because first of all we will create the vector database",
+    "input_length": 205,
+    "expected": "YES",
+    "response_time": 0.13884377479553223,
+    "success": true
+  },
+  {
+    "test_number": 34,
+    "input": "and we will do the cosine similarity search there and we will get the relevant chunks of data",
+    "input_length": 93,
+    "expected": "YES",
+    "response_time": 0.11122512817382812,
+    "success": true
+  },
+  {
+    "test_number": 35,
+    "input": "Why Cosine similarity only. Why not any other similarity?",
+    "input_length": 57,
+    "expected": "YES",
+    "response_time": 0.6836042404174805,
+    "success": true
+  },
+  {
+    "test_number": 36,
+    "input": "as per my knowledge they have other things like dot similarity and",
+    "input_length": 66,
+    "expected": "YES",
+    "response_time": 0.11477971076965332,
+    "success": true
+  },
+  {
+    "test_number": 37,
+    "input": "okay so according to me cosine similarity would be working like something it was a proper vector distance matching",
+    "input_length": 114,
+    "expected": "YES",
+    "response_time": 0.11188387870788574,
+    "success": true
+  },
+  {
+    "test_number": 38,
+    "input": "like for this vector whatever the vector is stored how much similarity it has mathematically i'm actually can't answer that's a very very well",
+    "input_length": 142,
+    "expected": "YES",
+    "response_time": 0.14008808135986328,
+    "success": true
+  },
+  {
+    "test_number": 39,
+    "input": "but yeah",
+    "input_length": 8,
+    "expected": "NO",
+    "response_time": 0.12621378898620605,
+    "success": true
+  },
+  {
+    "test_number": 40,
+    "input": "Which LLM models you have used",
+    "input_length": 30,
+    "expected": "YES",
+    "response_time": 0.11313509941101074,
+    "success": true
+  },
+  {
+    "test_number": 41,
+    "input": "so i have been majorly working on gcp so i have worked with mostly gemini models",
+    "input_length": 80,
+    "expected": "YES",
+    "response_time": 0.11221098899841309,
+    "success": true
+  },
+  {
+    "test_number": 42,
+    "input": "for my own personal projects i did have worked on different models like i've integrated chatbot apis and other what i can say",
+    "input_length": 125,
+    "expected": "YES",
+    "response_time": 0.1129000186920166,
+    "success": true
+  },
+  {
+    "test_number": 43,
+    "input": "mostly charity",
+    "input_length": 14,
+    "expected": "NO",
+    "response_time": 0.1250009536743164,
+    "success": true
+  },
+  {
+    "test_number": 44,
+    "input": "And what about the embedding models?",
+    "input_length": 36,
+    "expected": "YES",
+    "response_time": 0.22237515449523926,
+    "success": true
+  },
+  {
+    "test_number": 45,
+    "input": "embedding models we have used text embedding model from google",
+    "input_length": 62,
+    "expected": "YES",
+    "response_time": 0.1139369010925293,
+    "success": true
+  },
+  {
+    "test_number": 46,
+    "input": "and mostly that",
+    "input_length": 15,
+    "expected": "NO",
+    "response_time": 0.14863896369934082,
+    "success": true
+  },
+  {
+    "test_number": 47,
+    "input": "What is the vector size dimension of that embedding model?",
+    "input_length": 58,
+    "expected": "YES",
+    "response_time": 0.12022995948791504,
+    "success": true
+  },
+  {
+    "test_number": 48,
+    "input": "maybe one five hundred sixty eight dimensions around",
+    "input_length": 52,
+    "expected": "YES",
+    "response_time": 0.11629199981689453,
+    "success": true
+  },
+  {
+    "test_number": 49,
+    "input": "because newer models does have some higher like three thousand seventy two dimensions",
+    "input_length": 85,
+    "expected": "YES",
+    "response_time": 0.11472702026367188,
+    "success": true
+  },
+  {
+    "test_number": 50,
+    "input": "so in our case of gemini",
+    "input_length": 24,
+    "expected": "NO",
+    "response_time": 0.3744690418243408,
+    "success": true
+  },
+  {
+    "test_number": 51,
+    "input": "as the gemini is trained by google",
+    "input_length": 34,
+    "expected": "NO",
+    "response_time": 0.11487102508544922,
+    "success": true
+  },
+  {
+    "test_number": 52,
+    "input": "so we will take the embedding model from the google because they have a different vector size and when we do the vector search then it will be properly matching those results if we do another embedding model that it might not give the proper extraction results so if it is google then we will take the text embedding model zero zero four",
+    "input_length": 337,
+    "expected": "YES",
+    "response_time": 0.1716170310974121,
+    "success": true
+  },
+  {
+    "test_number": 53,
+    "input": "i think it has around seven hundred sixty eight dimensions",
+    "input_length": 58,
+    "expected": "YES",
+    "response_time": 0.11482810974121094,
+    "success": true
+  },
+  {
+    "test_number": 54,
+    "input": "sorry",
+    "input_length": 5,
+    "expected": "NO",
+    "response_time": 0.11615395545959473,
+    "success": true
+  },
+  {
+    "test_number": 55,
+    "input": "Now you want to create a chatbot?",
+    "input_length": 33,
+    "expected": "YES",
+    "response_time": 0.11365079879760742,
+    "success": true
+  },
+  {
+    "test_number": 56,
+    "input": "so we got that pdf data we will use a python library if you are using python here we will use there are other libraries like my video and pdf minor libraries that we have already used",
+    "input_length": 183,
+    "expected": "YES",
+    "response_time": 0.1438300609588623,
+    "success": true
+  },
+  {
+    "test_number": 57,
+    "input": "we'll take those libraries it is for text extraction next processing the pdf file extracting the text out of it",
+    "input_length": 111,
+    "expected": "YES",
+    "response_time": 0.10979604721069336,
+    "success": true
+  },
+  {
+    "test_number": 58,
+    "input": "Unstructured data is there and also images are there, then what you will do?",
+    "input_length": 76,
+    "expected": "YES",
+    "response_time": 0.24658989906311035,
+    "success": true
+  },
+  {
+    "test_number": 59,
+    "input": "Can you walk me through the process of setting up a CI/CD pipeline using GitHub Actions? I want to automate testing and deployment for my Node.js application and I'm not sure where to start with the configuration files.",
+    "input_length": 219,
+    "expected": "YES",
+    "response_time": 0.15348482131958008,
+    "success": true
+  },
+  {
+    "test_number": 60,
+    "input": "I'm getting a 'NoneType object has no attribute' error in my Python code when I try to access a dictionary key. Here's the traceback and the relevant code snippet. What could be causing this and how do I fix it? I've tried checking if the key exists but still getting the error.",
+    "input_length": 278,
+    "expected": "YES",
+    "response_time": 2.539802074432373,
+    "success": true
+  },
+  {
+    "test_number": 61,
+    "input": "What's the best way to handle authentication in a React application? Should I use JWT tokens stored in localStorage, httpOnly cookies, or something else? I'm concerned about security and XSS attacks.",
+    "input_length": 199,
+    "expected": "YES",
+    "response_time": 0.725466251373291,
+    "success": true
+  },
+  {
+    "test_number": 62,
+    "input": "How can I optimize database queries in PostgreSQL? My application is running slow with large datasets and I think it's because of inefficient queries. Should I add indexes or rewrite the queries?",
+    "input_length": 195,
+    "expected": "YES",
+    "response_time": 0.5015261173248291,
+    "success": true
+  },
+  {
+    "test_number": 63,
+    "input": "Can you explain the difference between async/await and promises in JavaScript? When should I use one over the other? I'm confused about error handling in both approaches.",
+    "input_length": 170,
+    "expected": "YES",
+    "response_time": 0.14102602005004883,
+    "success": true
+  },
+  {
+    "test_number": 64,
+    "input": "I'm trying to implement a binary search tree in C++. Can you show me how to write the insert and search methods? I understand the concept but struggling with the pointer manipulation.",
+    "input_length": 183,
+    "expected": "YES",
+    "response_time": 0.13836884498596191,
+    "success": true
+  },
+  {
+    "test_number": 65,
+    "input": "What are some common security vulnerabilities in web applications and how can I prevent them? I'm particularly concerned about SQL injection, XSS attacks, and CSRF. What are the best practices?",
+    "input_length": 193,
+    "expected": "YES",
+    "response_time": 0.25196003913879395,
+    "success": true
+  },
+  {
+    "test_number": 66,
+    "input": "How do I deploy a Docker container to AWS ECS? I've never used AWS before and need step-by-step instructions for setting up the task definition, service, and load balancer.",
+    "input_length": 172,
+    "expected": "YES",
+    "response_time": 0.1394789218902588,
+    "success": true
+  },
+  {
+    "test_number": 67,
+    "input": "Can you help me understand how garbage collection works in Java? I'm confused about the different types of garbage collectors like G1GC, ZGC, and when to use each one.",
+    "input_length": 167,
+    "expected": "YES",
+    "response_time": 0.13816070556640625,
+    "success": true
+  },
+  {
+    "test_number": 68,
+    "input": "wht is machne lerning and how dos it work? im new to this feild and want to lern more about it. can u explan the basics?",
+    "input_length": 120,
+    "expected": "YES",
+    "response_time": 0.14196109771728516,
+    "success": true
+  },
+  {
+    "test_number": 69,
+    "input": "can u explan wat is deep lerning? i herd its diferent from machne lerning but dont no how. also wat r neural networks?",
+    "input_length": 118,
+    "expected": "YES",
+    "response_time": 0.1602020263671875,
+    "success": true
+  },
+  {
+    "test_number": 70,
+    "input": "how do i fix this eror in my code? it says 'syntax eror' but i dont see whats rong. can u help me debug it?",
+    "input_length": 107,
+    "expected": "YES",
+    "response_time": 0.1447741985321045,
+    "success": true
+  },
+  {
+    "test_number": 71,
+    "input": "wat r the best programing languages to lern in 2024? im a beginer and want to start my carrer in tech. shud i lern python or javascript first?",
+    "input_length": 142,
+    "expected": "YES",
+    "response_time": 0.1383509635925293,
+    "success": true
+  },
+  {
+    "test_number": 72,
+    "input": "I have been working on this project for several weeks now and I'm encountering a persistent issue with memory leaks in my application. The application is built using React and Node.js, and I've tried various debugging techniques including using Chrome DevTools and the Node.js profiler, but I still can't pinpoint the exact source of the leak. The memory usage keeps growing over time, especially when users navigate between different pages. I've checked for event listeners that aren't being cleaned up and looked for circular references, but nothing seems to help. Could you provide some guidance on how to systematically identify and fix memory leaks in a full-stack JavaScript application? I would really appreciate any advice or tools you could recommend for this specific scenario.",
+    "input_length": 787,
+    "expected": "YES",
+    "response_time": 0.3574810028076172,
+    "success": true
+  },
+  {
+    "test_number": 73,
+    "input": "I'm currently learning about microservices architecture and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept of service discovery and how it works in practice. The main thing I'm struggling with is understanding how services find and communicate with each other in a distributed system, especially when services can be dynamically scaled up or down. I've tried implementing some examples using Docker and Kubernetes, but I keep running into networking issues and I'm not sure if I'm configuring the service mesh correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "input_length": 841,
+    "expected": "YES",
+    "response_time": 0.6251068115234375,
+    "success": true
+  },
+  {
+    "test_number": 74,
+    "input": "I need advice on choosing between MongoDB and PostgreSQL for my upcoming project. The project requirements include handling user authentication, storing product catalogs with complex relationships, processing real-time analytics, and supporting full-text search capabilities. I need to make sure I choose the right database technology. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, MongoDB is better for flexible schemas and horizontal scaling while PostgreSQL excels at complex queries and data integrity. However, I'm also concerned about factors like community support, documentation quality, learning curve, performance at scale, and long-term maintainability. My team has experience with SQL databases but we're open to learning NoSQL if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "input_length": 961,
+    "expected": "YES",
+    "response_time": 0.3376638889312744,
+    "success": true
+  },
+  {
+    "test_number": 75,
+    "input": "mmhmm",
+    "input_length": 5,
+    "expected": "NO",
+    "response_time": 0.13062071800231934,
+    "success": true
+  },
+  {
+    "test_number": 76,
+    "input": "sure thing",
+    "input_length": 10,
+    "expected": "NO",
+    "response_time": 0.12271690368652344,
+    "success": true
+  },
+  {
+    "test_number": 77,
+    "input": "yep",
+    "input_length": 3,
+    "expected": "NO",
+    "response_time": 0.12193894386291504,
+    "success": true
+  },
+  {
+    "test_number": 78,
+    "input": "okay cool",
+    "input_length": 9,
+    "expected": "NO",
+    "response_time": 0.12516093254089355,
+    "success": true
+  },
+  {
+    "test_number": 79,
+    "input": "gotcha",
+    "input_length": 6,
+    "expected": "NO",
+    "response_time": 0.12442708015441895,
+    "success": true
+  },
+  {
+    "test_number": 80,
+    "input": "makes sense",
+    "input_length": 11,
+    "expected": "NO",
+    "response_time": 0.12363481521606445,
+    "success": true
+  },
+  {
+    "test_number": 81,
+    "input": "aha",
+    "input_length": 3,
+    "expected": "NO",
+    "response_time": 0.12494182586669922,
+    "success": true
+  },
+  {
+    "test_number": 82,
+    "input": "nice",
+    "input_length": 4,
+    "expected": "NO",
+    "response_time": 0.11377620697021484,
+    "success": true
+  },
+  {
+    "test_number": 83,
+    "input": "sounds good",
+    "input_length": 11,
+    "expected": "NO",
+    "response_time": 0.12501096725463867,
+    "success": true
+  },
+  {
+    "test_number": 84,
+    "input": "perfect",
+    "input_length": 7,
+    "expected": "NO",
+    "response_time": 0.11390113830566406,
+    "success": true
+  },
+  {
+    "test_number": 85,
+    "input": "awesome",
+    "input_length": 7,
+    "expected": "NO",
+    "response_time": 0.11264276504516602,
+    "success": true
+  },
+  {
+    "test_number": 86,
+    "input": "interesting",
+    "input_length": 11,
+    "expected": "NO",
+    "response_time": 0.1143488883972168,
+    "success": true
+  },
+  {
+    "test_number": 87,
+    "input": "okay, I understand now",
+    "input_length": 22,
+    "expected": "NO",
+    "response_time": 0.10922789573669434,
+    "success": true
+  },
+  {
+    "test_number": 88,
+    "input": "that makes sense, thanks",
+    "input_length": 24,
+    "expected": "NO",
+    "response_time": 0.11075878143310547,
+    "success": true
+  },
+  {
+    "test_number": 89,
+    "input": "got it, I'll try that",
+    "input_length": 21,
+    "expected": "NO",
+    "response_time": 0.1128089427947998,
+    "success": true
+  },
+  {
+    "test_number": 90,
+    "input": "alright, sounds good to me",
+    "input_length": 26,
+    "expected": "NO",
+    "response_time": 0.11719179153442383,
+    "success": true
+  },
+  {
+    "test_number": 91,
+    "input": "yeah, I see what you mean",
+    "input_length": 25,
+    "expected": "NO",
+    "response_time": 0.12204694747924805,
+    "success": true
+  },
+  {
+    "test_number": 92,
+    "input": "hmm, interesting point",
+    "input_length": 22,
+    "expected": "NO",
+    "response_time": 0.11112284660339355,
+    "success": true
+  },
+  {
+    "test_number": 93,
+    "input": "right, I hadn't thought of that",
+    "input_length": 31,
+    "expected": "NO",
+    "response_time": 0.11919879913330078,
+    "success": true
+  },
+  {
+    "test_number": 94,
+    "input": "cool, that's helpful",
+    "input_length": 20,
+    "expected": "NO",
+    "response_time": 0.11388683319091797,
+    "success": true
+  }
+]

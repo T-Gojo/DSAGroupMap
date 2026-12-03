@@ -1,0 +1,195 @@
+{
+  "model": "qwen3:0.6b",
+  "timestamp": "2026-01-27T00:10:48.543610",
+  "summary": {
+    "total_tests": 20,
+    "correct": 10,
+    "accuracy": 50.0,
+    "avg_response_time": 0.08794045448303223,
+    "min_response_time": 0.08046507835388184,
+    "max_response_time": 0.1332411766052246,
+    "total_time": 1.7588090896606445
+  },
+  "results": [
+    {
+      "test_number": 1,
+      "input": "What is the capital of France?",
+      "expected": "YES",
+      "raw_response": "YES",
+      "extracted": "YES",
+      "correct": true,
+      "response_time": 0.1332411766052246
+    },
+    {
+      "test_number": 2,
+      "input": "Okay",
+      "expected": "NO",
+      "raw_response": "YES",
+      "extracted": "YES",
+      "correct": false,
+      "response_time": 0.09093618392944336
+    },
+    {
+      "test_number": 3,
+      "input": "Can you explain how RAG works?",
+      "expected": "YES",
+      "raw_response": "YES",
+      "extracted": "YES",
+      "correct": true,
+      "response_time": 0.08312511444091797
+    },
+    {
+      "test_number": 4,
+      "input": "Hmm",
+      "expected": "NO",
+      "raw_response": "YES",
+      "extracted": "YES",
+      "correct": false,
+      "response_time": 0.08546996116638184
+    },
+    {
+      "test_number": 5,
+      "input": "Tell me about machine learning",
+      "expected": "YES",
+      "raw_response": "YES",
+      "extracted": "YES",
+      "correct": true,
+      "response_time": 0.08597135543823242
+    },
+    {
+      "test_number": 6,
+      "input": "I see",
+      "expected": "NO",
+      "raw_response": "YES",
+      "extracted": "YES",
+      "correct": false,
+      "response_time": 0.08578205108642578
+    },
+    {
+      "test_number": 7,
+      "input": "How do I install Python?",
+      "expected": "YES",
+      "raw_response": "YES",
+      "extracted": "YES",
+      "correct": true,
+      "response_time": 0.08729195594787598
+    },
+    {
+      "test_number": 8,
+      "input": "Got it",
+      "expected": "NO",
+      "raw_response": "YES",
+      "extracted": "YES",
+      "correct": false,
+      "response_time": 0.08459115028381348
+    },
+    {
+      "test_number": 9,
+      "input": "What's the difference between FastAPI and Flask?",
+      "expected": "YES",
+      "raw_response": "YES",
+      "extracted": "YES",
+      "correct": true,
+      "response_time": 0.08536314964294434
+    },
+    {
+      "test_number": 10,
+      "input": "Uh-huh",
+      "expected": "NO",
+      "raw_response": "YES",
+      "extracted": "YES",
+      "correct": false,
+      "response_time": 0.08318495750427246
+    },
+    {
+      "test_number": 11,
+      "input": "Why is the sky blue?",
+      "expected": "YES",
+      "raw_response": "YES",
+      "extracted": "YES",
+      "correct": true,
+      "response_time": 0.10196304321289062
+    },
+    {
+      "test_number": 12,
+      "input": "Right",
+      "expected": "NO",
+      "raw_response": "YES",
+      "extracted": "YES",
+      "correct": false,
+      "response_time": 0.08686375617980957
+    },
+    {
+      "test_number": 13,
+      "input": "Could you help me debug this code?",
+      "expected": "YES",
+      "raw_response": "YES",
+      "extracted": "YES",
+      "correct": true,
+      "response_time": 0.08298897743225098
+    },
+    {
+      "test_number": 14,
+      "input": "Thanks",
+      "expected": "NO",
+      "raw_response": "YES",
+      "extracted": "YES",
+      "correct": false,
+      "response_time": 0.08479595184326172
+    },
+    {
+      "test_number": 15,
+      "input": "What are the best practices for prompt engineering?",
+      "expected": "YES",
+      "raw_response": "YES",
+      "extracted": "YES",
+      "correct": true,
+      "response_time": 0.08120918273925781
+    },
+    {
+      "test_number": 16,
+      "input": "Yeah",
+      "expected": "NO",
+      "raw_response": "YES",
+      "extracted": "YES",
+      "correct": false,
+      "response_time": 0.08271098136901855
+    },
+    {
+      "test_number": 17,
+      "input": "Explain vector databases",
+      "expected": "YES",
+      "raw_response": "YES",
+      "extracted": "YES",
+      "correct": true,
+      "response_time": 0.08375811576843262
+    },
+    {
+      "test_number": 18,
+      "input": "Alright",
+      "expected": "NO",
+      "raw_response": "YES",
+      "extracted": "YES",
+      "correct": false,
+      "response_time": 0.08476400375366211
+    },
+    {
+      "test_number": 19,
+      "input": "How does attention mechanism work in transformers?",
+      "expected": "YES",
+      "raw_response": "YES",
+      "extracted": "YES",
+      "correct": true,
+      "response_time": 0.08046507835388184
+    },
+    {
+      "test_number": 20,
+      "input": "Cool",
+      "expected": "NO",
+      "raw_response": "YES",
+      "extracted": "YES",
+      "correct": false,
+      "response_time": 0.08433294296264648
+    }
+  ]
+}

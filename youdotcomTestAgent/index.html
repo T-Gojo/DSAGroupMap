@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>You.com Agent Chat</title>
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --panel: #0f1217;
+      --surface: #141820;
+      --muted: #a3acb8;
+      --text: #f5f6f7;
+      --accent: #4da3ff;
+      --accent-2: #6f8bff;
+      --border: #1c222d;
+      --radius: 14px;
+      --shadow: 0 24px 60px rgba(0,0,0,0.6);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      height: 100vh;
+      background: radial-gradient(circle at 10% 20%, rgba(255,255,255,0.05) 0%, transparent 25%),
+                  radial-gradient(circle at 80% 0%, rgba(255,255,255,0.03) 0%, transparent 30%),
+                  linear-gradient(180deg, #0b0d10 0%, #0d1014 40%, #0b0d10 100%);
+      color: var(--text);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      overflow: hidden;
+    }
+    @media (max-width: 900px) {
+      body {
+        grid-template-columns: 1fr;
+      }
+      .sidebar {
+        display: none;
+      }
+    }
+    .sidebar {
+      background: #0d1014;
+      border-right: 1px solid var(--border);
+      padding: 18px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .sidebar .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 16px;
+      color: #e5e7eb;
+    }
+    .sidebar nav {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 6px;
+      color: var(--muted);
+    }
+    .nav-item {
+      padding: 10px 12px;
+      border-radius: 10px;
+      color: #dfe3ea;
+      text-decoration: none;
+      display: block;
+      transition: background 0.2s, color 0.2s;
+    }
+    .nav-item:hover { background: #111722; color: #fff; }
+
+    .main {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 32px;
+      overflow: hidden;
+      min-height: 100vh;
+      height: 100vh;
+    }
+    .main::before,
+    .main::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .main::before {
+      background: radial-gradient(circle at 30% 40%, rgba(255,255,255,0.04), transparent 38%),
+                  radial-gradient(circle at 70% 20%, rgba(255,255,255,0.03), transparent 38%);
+      z-index: 0;
+    }
+    .main::after {
+      background: linear-gradient(180deg, rgba(0,0,0,0.35), transparent 45%);
+      z-index: 0;
+    }
+
+    .content {
+      flex: 1 1 auto;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      overflow-y: auto;
+      padding: 0 0 140px;
+      scroll-behavior: smooth;
+      z-index: 1;
+    }
+    .hero {
+      margin: 40px auto 20px;
+      text-align: center;
+      max-width: 780px;
+      width: 100%;
+      display: grid;
+      gap: 18px;
+    }
+    .hero h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .input-shell {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 14px;
+      box-shadow: var(--shadow);
+    }
+    .input-shell .prefix {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: #1a2331;
+      color: #d7e0ec;
+      font-weight: 700;
+      font-size: 18px;
+    }
+    .input-shell textarea {
+      flex: 1;
+      background: transparent;
+      border: none;
+      color: var(--text);
+      font-size: 15px;
+      font-family: inherit;
+      resize: none;
+      outline: none;
+      padding: 8px 0;
+      max-height: 120px;
+      min-height: 24px;
+    }
+    .input-shell .actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .chip {
+      background: #1a2331;
+      color: #dfe3ea;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 10px;
+      font-size: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #dfe3ea;
+      font-size: 12px;
+    }
+    .send-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: none;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #0b0f15;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(108,177,255,0.35);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .send-btn:hover { transform: translateY(-1px); box-shadow: 0 10px 28px rgba(108,177,255,0.45); }
+    .send-btn:disabled { opacity: 0.6; cursor: not-allowed; box-shadow: none; }
+
+    .chat-area {
+      width: min(980px, 100%);
+      margin: 28px auto 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding-bottom: 32px;
+      z-index: 1;
+      flex: 1 1 auto;
+    }
+    .msg {
+      max-width: 80%;
+      padding: 12px 16px;
+      border-radius: 18px;
+      line-height: 1.6;
+      word-break: break-word;
+      font-size: 15px;
+    }
+    .msg.user {
+      align-self: flex-end;
+      background: #1e2634;
+      border: 1px solid #273142;
+      color: #e8ecf3;
+      border-bottom-right-radius: 8px;
+    }
+    .msg.agent {
+      align-self: flex-start;
+      background: #151b24;
+      border: 1px solid #1f2836;
+      border-bottom-left-radius: 8px;
+      color: #e8ecf3;
+    }
+    .msg.error { border: 1px solid #f87171; color: #fca5a5; background: rgba(248,113,113,0.08); }
+    .msg .meta {
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+  </style>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="logo">◆ You Agent</div>
+    <nav>
+      <a class="nav-item" href="#">You.com</a>
+    </nav>
+  </aside>
+
+  <main class="main">
+    <div class="content">
+      <section class="hero">
+        <h1>What can I help with?</h1>
+      </section>
+
+      <section id="chatWindow" class="chat-area" aria-live="polite"></section>
+    </div>
+
+    <div style="position: sticky; bottom: 0; width: 100%; background: linear-gradient(180deg, transparent, rgba(11,15,21,0.75)); padding: 20px 0 6px; display: flex; justify-content: center; z-index: 2;">
+      <div style="width: min(980px, 100%); display: grid; gap: 10px;">
+        <div class="input-shell">
+          <div class="prefix">+</div>
+          <textarea id="inputText" placeholder="Ask anything" rows="1"></textarea>
+          <div class="actions">
+            <button id="submitBtn" class="send-btn" aria-label="Send">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 11.5L20 4L12.5 20L11 13.5L4 11.5Z" fill="currentColor" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const chatWindow = document.getElementById('chatWindow');
+    const inputText = document.getElementById('inputText');
+    const submitBtn = document.getElementById('submitBtn');
+
+    const endpoint = '/api/run';
+    let apiKey = '';
+    let agentId = '';
+
+    async function loadEnv() {
+      try {
+        const resp = await fetch('/.env');
+        const text = await resp.text();
+        text.split('\n').forEach(line => {
+          const [k, v] = line.split('=');
+          if (k === 'API_KEY') apiKey = v?.trim();
+          if (k === 'AGENT_ID') agentId = v?.trim();
+        });
+        if (!apiKey || !agentId) {
+          console.warn('Missing API_KEY or AGENT_ID in .env');
+        }
+      } catch (err) {
+        console.error('Failed to load .env', err);
+      }
+    }
+
+    function renderMarkdown(text) {
+      let html = text;
+      html = html.replace(/^### (.*$)/gim, '<h3>$1</h3>');
+      html = html.replace(/^## (.*$)/gim, '<h2>$1</h2>');
+      html = html.replace(/^# (.*$)/gim, '<h1>$1</h1>');
+      html = html.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+      html = html.replace(/\*(.*?)\*/g, '<em>$1</em>');
+      html = html.replace(/```(\w+)?\n([\s\S]*?)```/g, (match, lang, code) => {
+        const pre = document.createElement('pre');
+        const codeEl = document.createElement('code');
+        if (lang) codeEl.className = `language-${lang}`;
+        codeEl.textContent = code.trim();
+        pre.appendChild(codeEl);
+        return pre.outerHTML;
+      });
+      html = html.replace(/`([^`]+)`/g, '<code>$1</code>');
+      html = html.replace(/(\|.*\|[\r\n]+\|[-\s\|]+\|[\r\n]+((\|.*\|[\r\n]*))+)/g, (match) => {
+        const rows = match.trim().split('\n');
+        const thead = rows[1].split('|').slice(1, -1).map(() => 'th').join('');
+        const tbody = rows.slice(2).map(row => {
+          const cols = row.split('|').slice(1, -1).map(cell => `<td>${cell.trim()}</td>`).join('');
+          return `<tr>${cols}</tr>`;
+        }).join('');
+        return `<table><thead><tr>${thead.replace(/th/g, '<th>')}</tr></thead><tbody>${tbody}</tbody></table>`;
+      });
+      html = html.replace(/^\* (.+)$/gim, '<li>$1</li>');
+      html = html.replace(/(<li>.*<\/li>)/s, '<ul>$1</ul>');
+      html = html.replace(/^\d+\. (.+)$/gim, '<li>$1</li>');
+      html = html.replace(/(<li>.*<\/li>)/s, '<ol>$1</ol>');
+      html = html.replace(/\n/g, '<br>');
+      return html;
+    }
+
+    function addMessage(role, content, isError = false, elapsed = null) {
+      const div = document.createElement('div');
+      div.className = `msg ${role}` + (isError ? ' error' : '');
+      if (role === 'agent' && !isError) {
+        div.innerHTML = renderMarkdown(content);
+      } else {
+        div.textContent = content;
+      }
+      if (elapsed && role === 'agent') {
+        const meta = document.createElement('div');
+        meta.className = 'meta';
+        meta.textContent = `${elapsed.toFixed(2)}s`;
+        div.appendChild(meta);
+      }
+      chatWindow.appendChild(div);
+      chatWindow.scrollTop = chatWindow.scrollHeight;
+    }
+
+    async function handleStream(response, startMs) {
+      const reader = response.body.getReader();
+      const decoder = new TextDecoder();
+      let buffer = '';
+      const agentMsgDiv = document.createElement('div');
+      agentMsgDiv.className = 'msg agent';
+      chatWindow.appendChild(agentMsgDiv);
+      chatWindow.scrollTop = chatWindow.scrollHeight;
+      console.log('Streaming...');
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        buffer += decoder.decode(value, { stream: true });
+        const parts = buffer.split('\n\n');
+        buffer = parts.pop() || '';
+        for (const part of parts) {
+          const line = part.trim();
+          if (!line.startsWith('data:')) continue;
+          const payload = line.replace(/^data:\s*/, '');
+          try {
+            const parsed = JSON.parse(payload);
+            if (parsed?.data?.response?.delta) {
+              agentMsgDiv.textContent += parsed.data.response.delta;
+            } else if (parsed?.data?.response?.text) {
+              agentMsgDiv.textContent += parsed.data.response.text;
+            }
+            chatWindow.scrollTop = chatWindow.scrollHeight;
+          } catch {
+            agentMsgDiv.textContent += payload + '\n';
+            chatWindow.scrollTop = chatWindow.scrollHeight;
+          }
+        }
+      }
+      const elapsed = (Date.now() - startMs) / 1000;
+      const meta = document.createElement('div');
+      meta.className = 'meta';
+      meta.textContent = `${elapsed.toFixed(2)}s`;
+      agentMsgDiv.appendChild(meta);
+      console.log('Stream complete');
+    }
+
+    async function send() {
+      const message = inputText.value.trim();
+      if (!message) return;
+      if (!apiKey || !agentId) {
+        addMessage('agent', 'Missing API key or agent ID (check .env)', true);
+        return;
+      }
+      addMessage('user', message);
+      inputText.value = '';
+      inputText.style.height = 'auto';
+      submitBtn.disabled = true;
+      const startMs = Date.now();
+      try {
+        const response = await fetch(endpoint, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Authorization': `Bearer ${apiKey}`,
+          },
+          body: JSON.stringify({
+            agent: agentId,
+            input: message,
+            stream: false,
+          }),
+        });
+        const text = await response.text();
+        let data = null;
+        try { data = text ? JSON.parse(text) : null; } catch {}
+        if (!response.ok) {
+          const errMsg = (data && (data.message || data.error)) || text || response.statusText || 'Request failed';
+          throw new Error(`${response.status}: ${errMsg}`);
+        }
+        const elapsed = (Date.now() - startMs) / 1000;
+        const content = (data && data.output && data.output[0] && data.output[0].text) || (data && data.response) || text || 'No content';
+        addMessage('agent', content, false, elapsed);
+      } catch (err) {
+        const msg = err?.message || 'Unexpected error';
+        addMessage('agent', msg, true);
+      } finally {
+        submitBtn.disabled = false;
+      }
+    }
+
+    submitBtn.addEventListener('click', send);
+    inputText.addEventListener('keydown', e => {
+      if (e.key === 'Enter' && !e.shiftKey) {
+        e.preventDefault();
+        send();
+      }
+    });
+    inputText.addEventListener('input', () => {
+      inputText.style.height = 'auto';
+      inputText.style.height = Math.min(inputText.scrollHeight, 120) + 'px';
+    });
+
+    loadEnv();
+  </script>
+</body>
+</html>

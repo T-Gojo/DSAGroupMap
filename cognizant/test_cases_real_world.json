@@ -1,0 +1,566 @@
+[
+  {
+    "input": "okay so yeah my name is prasanna i have around three point six years of experience i've been working mostly on data engineering data pipeline development backend automations and generated",
+    "expected": "YES",
+    "source": "gemini_live__can.md",
+    "type": "introduction"
+  },
+  {
+    "input": "okay",
+    "expected": "NO",
+    "source": "gemini_live__can.md",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "so one of the recent project that i have done is we have built a solution for the customer where we have actually the requirement was to understand the transcript data and decide whether the employee",
+    "expected": "YES",
+    "source": "gemini_live__can.md",
+    "type": "project_explanation"
+  },
+  {
+    "input": "thank you",
+    "expected": "NO",
+    "source": "gemini_live__can.md",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "Can you explain how RAG works? I'm trying to understand the transcript data and decide whether the employee should get the unemployment bonus or not so it was a nevada state project we have been provided with transcript data",
+    "expected": "YES",
+    "source": "gemini_live__can.md",
+    "type": "technical_question"
+  },
+  {
+    "input": "okay so as i said this is a state project so there have been hearings and those transcript data that we have got and the employee was mostly stating why he was unemployed and the judge was understanding the things",
+    "expected": "YES",
+    "source": "gemini_live__can.md",
+    "type": "context_explanation"
+  },
+  {
+    "input": "this is the whole case",
+    "expected": "NO",
+    "source": "gemini_live__can.md",
+    "type": "statement"
+  },
+  {
+    "input": "like we have used cloud functions cloud storage and cloud run applications here",
+    "expected": "YES",
+    "source": "gemini_live__can.md",
+    "type": "technical_detail"
+  },
+  {
+    "input": "yeah i'm pretty much good at python because i have around four years of experience",
+    "expected": "YES",
+    "source": "gemini_live__can.md",
+    "type": "skill_statement"
+  },
+  {
+    "input": "sure",
+    "expected": "NO",
+    "source": "gemini_live__can.md",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "just a minute",
+    "expected": "NO",
+    "source": "gemini_live__can.md",
+    "type": "filler"
+  },
+  {
+    "input": "it is visible",
+    "expected": "NO",
+    "source": "gemini_live__can.md",
+    "type": "confirmation"
+  },
+  {
+    "input": "yeah if you can explain a little bit",
+    "expected": "YES",
+    "source": "gemini_live__can.md",
+    "type": "request"
+  },
+  {
+    "input": "as far i understand",
+    "expected": "NO",
+    "source": "gemini_live__can.md",
+    "type": "filler"
+  },
+  {
+    "input": "Let's say you did accurately, like the data is correct. Then also it is not able to extract the proper information. So what do you think? What is the issue or what approach you should use here?",
+    "expected": "YES",
+    "source": "gemini_live__int (1).md",
+    "type": "technical_question"
+  },
+  {
+    "input": "if we have stored the thing then i think we should focus on the prompt engineering maybe",
+    "expected": "YES",
+    "source": "gemini_live__int (1).md",
+    "type": "suggestion"
+  },
+  {
+    "input": "because",
+    "expected": "NO",
+    "source": "gemini_live__int (1).md",
+    "type": "filler"
+  },
+  {
+    "input": "other thing right yes",
+    "expected": "NO",
+    "source": "gemini_live__int (1).md",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "Have you heard about the rack Fusion?",
+    "expected": "YES",
+    "source": "gemini_live__int (1).md",
+    "type": "technical_question"
+  },
+  {
+    "input": "Have you heard about the RE ranking?",
+    "expected": "YES",
+    "source": "gemini_live__int (1).md",
+    "type": "technical_question"
+  },
+  {
+    "input": "i heard about those hybrid retrievers but rank fusion i think i want implemented it i heard about ranking yes like after getting the data we can rename it output and if it is not good then we can again pass it we can again get the output right",
+    "expected": "YES",
+    "source": "gemini_live__int (1).md",
+    "type": "explanation"
+  },
+  {
+    "input": "Do you know any re ranking model?",
+    "expected": "YES",
+    "source": "gemini_live__int (1).md",
+    "type": "technical_question"
+  },
+  {
+    "input": "i am actually not familiar with the ranking models i would say",
+    "expected": "YES",
+    "source": "gemini_live__int (1).md",
+    "type": "admission"
+  },
+  {
+    "input": "yes",
+    "expected": "NO",
+    "source": "gemini_live__int (1).md",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "okay retriever side",
+    "expected": "NO",
+    "source": "gemini_live__int (1).md",
+    "type": "filler"
+  },
+  {
+    "input": "like what is rag according to you? Just explain me all the components",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "technical_question"
+  },
+  {
+    "input": "so i will write myself",
+    "expected": "NO",
+    "source": "gemini_live__int (2).md",
+    "type": "statement"
+  },
+  {
+    "input": "so rack stands for retrieval augmented generations",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "definition"
+  },
+  {
+    "input": "retrieval here means we are fetching the data and generation here means we are obviously generating with generative ai so it is basically on a simple terms it was like retrieving the data augmenting the response of the generative i so it is total of a returnable organization rag what we do in the rack for rag architecture we basically take the user query because llms have been trend on some not static but they are not actually properly",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "explanation"
+  },
+  {
+    "input": "what you can call it",
+    "expected": "NO",
+    "source": "gemini_live__int (2).md",
+    "type": "filler"
+  },
+  {
+    "input": "updated with latest results like so they don't have any training data of the current scenarios or even the corporate organizations who have their private data so they have not trained in those things",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "explanation"
+  },
+  {
+    "input": "so rag provides those additional context to the llm that can actually take as a context and it can generate the response accordingly",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "explanation"
+  },
+  {
+    "input": "so in normal scenario we just pass the user query it will just give an answer what it has been trained on but with rag we will do a similarity search because first of all we will create the vector database",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "explanation"
+  },
+  {
+    "input": "and we will do the cosine similarity search there and we will get the relevant chunks of data",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "explanation"
+  },
+  {
+    "input": "Why Cosine similarity only. Why not any other similarity?",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "technical_question"
+  },
+  {
+    "input": "as per my knowledge they have other things like dot similarity and",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "partial_answer"
+  },
+  {
+    "input": "okay so according to me cosine similarity would be working like something it was a proper vector distance matching",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "explanation"
+  },
+  {
+    "input": "like for this vector whatever the vector is stored how much similarity it has mathematically i'm actually can't answer that's a very very well",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "admission"
+  },
+  {
+    "input": "but yeah",
+    "expected": "NO",
+    "source": "gemini_live__int (2).md",
+    "type": "filler"
+  },
+  {
+    "input": "Which LLM models you have used",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "technical_question"
+  },
+  {
+    "input": "so i have been majorly working on gcp so i have worked with mostly gemini models",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "answer"
+  },
+  {
+    "input": "for my own personal projects i did have worked on different models like i've integrated chatbot apis and other what i can say",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "explanation"
+  },
+  {
+    "input": "mostly charity",
+    "expected": "NO",
+    "source": "gemini_live__int (2).md",
+    "type": "filler"
+  },
+  {
+    "input": "And what about the embedding models?",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "technical_question"
+  },
+  {
+    "input": "embedding models we have used text embedding model from google",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "answer"
+  },
+  {
+    "input": "and mostly that",
+    "expected": "NO",
+    "source": "gemini_live__int (2).md",
+    "type": "filler"
+  },
+  {
+    "input": "What is the vector size dimension of that embedding model?",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "technical_question"
+  },
+  {
+    "input": "maybe one five hundred sixty eight dimensions around",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "answer"
+  },
+  {
+    "input": "because newer models does have some higher like three thousand seventy two dimensions",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "clarification"
+  },
+  {
+    "input": "so in our case of gemini",
+    "expected": "NO",
+    "source": "gemini_live__int (2).md",
+    "type": "filler"
+  },
+  {
+    "input": "as the gemini is trained by google",
+    "expected": "NO",
+    "source": "gemini_live__int (2).md",
+    "type": "statement"
+  },
+  {
+    "input": "so we will take the embedding model from the google because they have a different vector size and when we do the vector search then it will be properly matching those results if we do another embedding model that it might not give the proper extraction results so if it is google then we will take the text embedding model zero zero four",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "explanation"
+  },
+  {
+    "input": "i think it has around seven hundred sixty eight dimensions",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "answer"
+  },
+  {
+    "input": "sorry",
+    "expected": "NO",
+    "source": "gemini_live__int (2).md",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "Now you want to create a chatbot?",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "question"
+  },
+  {
+    "input": "so we got that pdf data we will use a python library if you are using python here we will use there are other libraries like my video and pdf minor libraries that we have already used",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "explanation"
+  },
+  {
+    "input": "we'll take those libraries it is for text extraction next processing the pdf file extracting the text out of it",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "explanation"
+  },
+  {
+    "input": "Unstructured data is there and also images are there, then what you will do?",
+    "expected": "YES",
+    "source": "gemini_live__int (2).md",
+    "type": "technical_question"
+  },
+  {
+    "input": "Can you walk me through the process of setting up a CI/CD pipeline using GitHub Actions? I want to automate testing and deployment for my Node.js application and I'm not sure where to start with the configuration files.",
+    "expected": "YES",
+    "source": "synthetic",
+    "type": "technical_question"
+  },
+  {
+    "input": "I'm getting a 'NoneType object has no attribute' error in my Python code when I try to access a dictionary key. Here's the traceback and the relevant code snippet. What could be causing this and how do I fix it? I've tried checking if the key exists but still getting the error.",
+    "expected": "YES",
+    "source": "synthetic",
+    "type": "debugging_question"
+  },
+  {
+    "input": "What's the best way to handle authentication in a React application? Should I use JWT tokens stored in localStorage, httpOnly cookies, or something else? I'm concerned about security and XSS attacks.",
+    "expected": "YES",
+    "source": "synthetic",
+    "type": "technical_question"
+  },
+  {
+    "input": "How can I optimize database queries in PostgreSQL? My application is running slow with large datasets and I think it's because of inefficient queries. Should I add indexes or rewrite the queries?",
+    "expected": "YES",
+    "source": "synthetic",
+    "type": "performance_question"
+  },
+  {
+    "input": "Can you explain the difference between async/await and promises in JavaScript? When should I use one over the other? I'm confused about error handling in both approaches.",
+    "expected": "YES",
+    "source": "synthetic",
+    "type": "technical_question"
+  },
+  {
+    "input": "I'm trying to implement a binary search tree in C++. Can you show me how to write the insert and search methods? I understand the concept but struggling with the pointer manipulation.",
+    "expected": "YES",
+    "source": "synthetic",
+    "type": "coding_question"
+  },
+  {
+    "input": "What are some common security vulnerabilities in web applications and how can I prevent them? I'm particularly concerned about SQL injection, XSS attacks, and CSRF. What are the best practices?",
+    "expected": "YES",
+    "source": "synthetic",
+    "type": "security_question"
+  },
+  {
+    "input": "How do I deploy a Docker container to AWS ECS? I've never used AWS before and need step-by-step instructions for setting up the task definition, service, and load balancer.",
+    "expected": "YES",
+    "source": "synthetic",
+    "type": "deployment_question"
+  },
+  {
+    "input": "Can you help me understand how garbage collection works in Java? I'm confused about the different types of garbage collectors like G1GC, ZGC, and when to use each one.",
+    "expected": "YES",
+    "source": "synthetic",
+    "type": "technical_question"
+  },
+  {
+    "input": "wht is machne lerning and how dos it work? im new to this feild and want to lern more about it. can u explan the basics?",
+    "expected": "YES",
+    "source": "synthetic",
+    "type": "question_with_typos"
+  },
+  {
+    "input": "can u explan wat is deep lerning? i herd its diferent from machne lerning but dont no how. also wat r neural networks?",
+    "expected": "YES",
+    "source": "synthetic",
+    "type": "question_with_typos"
+  },
+  {
+    "input": "how do i fix this eror in my code? it says 'syntax eror' but i dont see whats rong. can u help me debug it?",
+    "expected": "YES",
+    "source": "synthetic",
+    "type": "question_with_typos"
+  },
+  {
+    "input": "wat r the best programing languages to lern in 2024? im a beginer and want to start my carrer in tech. shud i lern python or javascript first?",
+    "expected": "YES",
+    "source": "synthetic",
+    "type": "question_with_typos"
+  },
+  {
+    "input": "I have been working on this project for several weeks now and I'm encountering a persistent issue with memory leaks in my application. The application is built using React and Node.js, and I've tried various debugging techniques including using Chrome DevTools and the Node.js profiler, but I still can't pinpoint the exact source of the leak. The memory usage keeps growing over time, especially when users navigate between different pages. I've checked for event listeners that aren't being cleaned up and looked for circular references, but nothing seems to help. Could you provide some guidance on how to systematically identify and fix memory leaks in a full-stack JavaScript application? I would really appreciate any advice or tools you could recommend for this specific scenario.",
+    "expected": "YES",
+    "source": "synthetic",
+    "type": "long_question"
+  },
+  {
+    "input": "I'm currently learning about microservices architecture and I find it quite fascinating but also challenging. I've read several articles and watched some tutorials, but I still don't fully grasp the concept of service discovery and how it works in practice. The main thing I'm struggling with is understanding how services find and communicate with each other in a distributed system, especially when services can be dynamically scaled up or down. I've tried implementing some examples using Docker and Kubernetes, but I keep running into networking issues and I'm not sure if I'm configuring the service mesh correctly. Could you explain this in a way that's easier to understand, perhaps with some practical examples that demonstrate the key concepts? I learn best through hands-on practice, so code examples would be particularly helpful.",
+    "expected": "YES",
+    "source": "synthetic",
+    "type": "long_question"
+  },
+  {
+    "input": "I need advice on choosing between MongoDB and PostgreSQL for my upcoming project. The project requirements include handling user authentication, storing product catalogs with complex relationships, processing real-time analytics, and supporting full-text search capabilities. I need to make sure I choose the right database technology. I've done some research and both options seem viable, but they have different strengths and weaknesses. From what I understand, MongoDB is better for flexible schemas and horizontal scaling while PostgreSQL excels at complex queries and data integrity. However, I'm also concerned about factors like community support, documentation quality, learning curve, performance at scale, and long-term maintainability. My team has experience with SQL databases but we're open to learning NoSQL if it makes sense for the project. What would you recommend given these considerations? Are there any other alternatives I should consider?",
+    "expected": "YES",
+    "source": "synthetic",
+    "type": "long_question"
+  },
+  {
+    "input": "mmhmm",
+    "expected": "NO",
+    "source": "synthetic",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "sure thing",
+    "expected": "NO",
+    "source": "synthetic",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "yep",
+    "expected": "NO",
+    "source": "synthetic",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "okay cool",
+    "expected": "NO",
+    "source": "synthetic",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "gotcha",
+    "expected": "NO",
+    "source": "synthetic",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "makes sense",
+    "expected": "NO",
+    "source": "synthetic",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "aha",
+    "expected": "NO",
+    "source": "synthetic",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "nice",
+    "expected": "NO",
+    "source": "synthetic",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "sounds good",
+    "expected": "NO",
+    "source": "synthetic",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "perfect",
+    "expected": "NO",
+    "source": "synthetic",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "awesome",
+    "expected": "NO",
+    "source": "synthetic",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "interesting",
+    "expected": "NO",
+    "source": "synthetic",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "okay, I understand now",
+    "expected": "NO",
+    "source": "synthetic",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "that makes sense, thanks",
+    "expected": "NO",
+    "source": "synthetic",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "got it, I'll try that",
+    "expected": "NO",
+    "source": "synthetic",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "alright, sounds good to me",
+    "expected": "NO",
+    "source": "synthetic",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "yeah, I see what you mean",
+    "expected": "NO",
+    "source": "synthetic",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "hmm, interesting point",
+    "expected": "NO",
+    "source": "synthetic",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "right, I hadn't thought of that",
+    "expected": "NO",
+    "source": "synthetic",
+    "type": "acknowledgement"
+  },
+  {
+    "input": "cool, that's helpful",
+    "expected": "NO",
+    "source": "synthetic",
+    "type": "acknowledgement"
+  }
+]
