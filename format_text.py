@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
-input_file = "/Users/thunder/MainCodeBase/DSAGroupMap/format_data.txt"
-output_file = "/Users/thunder/MainCodeBase/DSAGroupMap/formatted_output.txt"
+input_file = "/Users/thunder/MainCodeBase/Career/DSAGroupMap/format_data.txt"
+output_file = "/Users/thunder/MainCodeBase/Career/DSAGroupMap/formatted_output.txt"
 
 with open(input_file, 'r', encoding='utf-8') as f:
     content = f.read()
